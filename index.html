@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Butuan City ETRACS - Online Business Permits, Licensing, and Tax Payment Processing">
+  <meta name="keywords" content="Butuan City, ETRACS, business permit, tax payment, online services">
+  <meta name="author" content="Butuan City Government">
+  
+  <title>Butuan City ETRACS - Online Services Portal</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  
+  <!-- Skip to Main Content (Accessibility) -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+  
+  <!-- Top Navigation Bar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Brand Logo and Name -->
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-water"></i>
+        <span>Butuan City ETRACS</span>
+      </a>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="new-business.html">New Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="renewal.html">Renewal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="payment.html">Payment</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tracking.html">Track Application</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="faq.html">FAQ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="account.html">
+              <i class="bi bi-person-circle"></i> Account
+            </a>
+          </li>
+          <li class="nav-item">
+            <!-- Dark Mode Toggle -->
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7 hero-content">
+          <h1 class="hero-title fade-in">Welcome to Butuan City ETRACS</h1>
+          <p class="hero-subtitle slide-in-up">Your gateway to fast, efficient, and transparent business services. Apply for permits, renew licenses, and pay taxes online - anytime, anywhere.</p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="new-business.html" class="btn btn-light btn-lg">
+              <i class="bi bi-plus-circle me-2"></i>Apply for New Business
+            </a>
+            <a href="tracking.html" class="btn btn-outline-light btn-lg">
+              <i class="bi bi-search me-2"></i>Track Application
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <!-- Placeholder for hero illustration/image -->
+          <div class="text-center">
+            <i class="bi bi-water" style="font-size: 12rem; color: rgba(255,255,255,0.2);"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <div class="container">
+      
+      <!-- Quick Access Services Section -->
+      <section class="mb-5">
+        <div class="text-center mb-4">
+          <h2 class="text-gradient">Quick Access Services</h2>
+          <p class="text-secondary">Choose a service to get started</p>
+        </div>
+        
+        <div class="row g-4">
+          <!-- New Business Application Card -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <div class="card-icon mx-auto">
+                  <i class="bi bi-file-earmark-plus"></i>
+                </div>
+                <h5 class="card-title">New Business</h5>
+                <p class="card-text text-secondary">Apply for a new business permit and get started with your entrepreneurial journey.</p>
+                <a href="new-business.html" class="btn btn-primary w-100">
+                  Apply Now <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Business Renewal Card -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <div class="card-icon mx-auto">
+                  <i class="bi bi-arrow-repeat"></i>
+                </div>
+                <h5 class="card-title">Renew Permit</h5>
+                <p class="card-text text-secondary">Renew your existing business permit quickly and maintain compliance.</p>
+                <a href="renewal.html" class="btn btn-primary w-100">
+                  Renew Now <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Payment Processing Card -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <div class="card-icon mx-auto">
+                  <i class="bi bi-credit-card"></i>
+                </div>
+                <h5 class="card-title">Pay Fees</h5>
+                <p class="card-text text-secondary">Process your tax and permit payments securely through multiple channels.</p>
+                <a href="payment.html" class="btn btn-primary w-100">
+                  Pay Now <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Track Application Card -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <div class="card-icon mx-auto">
+                  <i class="bi bi-clock-history"></i>
+                </div>
+                <h5 class="card-title">Track Status</h5>
+                <p class="card-text text-secondary">Monitor your application status in real-time and stay informed.</p>
+                <a href="tracking.html" class="btn btn-primary w-100">
+                  Track Now <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Statistics Dashboard Section -->
+      <section class="mb-5">
+        <div class="text-center mb-4">
+          <h2 class="text-gradient">Performance Metrics</h2>
+          <p class="text-secondary">Transparency in our service delivery</p>
+        </div>
+        
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="stat-card">
+              <div class="stat-value">
+                <span id="totalApplications">8,543</span>
+              </div>
+              <div class="stat-label">Applications Processed</div>
+              <div class="stat-trend">
+                <i class="bi bi-arrow-up"></i> 12% from last month
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-3">
+            <div class="stat-card">
+              <div class="stat-value">
+                <span id="avgProcessingTime">3.5</span> days
+              </div>
+              <div class="stat-label">Average Processing Time</div>
+              <div class="stat-trend">
+                <i class="bi bi-arrow-down"></i> 18% faster than before
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-3">
+            <div class="stat-card">
+              <div class="stat-value">
+                <span id="satisfactionRate">96.8</span>%
+              </div>
+              <div class="stat-label">Customer Satisfaction</div>
+              <div class="stat-trend">
+                <i class="bi bi-arrow-up"></i> 4.2% improvement
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-md-6 col-lg-3">
+            <div class="stat-card">
+              <div class="stat-value">
+                ₱<span id="totalTransactions">24.5M</span>
+              </div>
+              <div class="stat-label">Total Transactions</div>
+              <div class="stat-trend">
+                <i class="bi bi-arrow-up"></i> This quarter
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Recent Announcements Section -->
+      <section class="mb-5">
+        <div class="row">
+          <div class="col-lg-8 mb-4 mb-lg-0">
+            <div class="card">
+              <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">
+                  <i class="bi bi-megaphone me-2"></i>Recent Announcements
+                </h5>
+                <a href="#" class="text-decoration-none">View All</a>
+              </div>
+              <div class="card-body">
+                <!-- Announcement Item 1 -->
+                <div class="d-flex gap-3 mb-3 pb-3 border-bottom">
+                  <div class="flex-shrink-0">
+                    <div class="rounded-circle bg-primary bg-opacity-10 p-3">
+                      <i class="bi bi-info-circle text-primary fs-4"></i>
+                    </div>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-1">Extended Business Permit Renewal Deadline</h6>
+                    <p class="text-secondary small mb-1">The deadline for 2024 business permit renewal has been extended to January 31, 2024. Take advantage of penalty-free renewal.</p>
+                    <small class="text-muted">
+                      <i class="bi bi-calendar3 me-1"></i>December 1, 2023
+                    </small>
+                  </div>
+                </div>
+                
+                <!-- Announcement Item 2 -->
+                <div class="d-flex gap-3 mb-3 pb-3 border-bottom">
+                  <div class="flex-shrink-0">
+                    <div class="rounded-circle bg-success bg-opacity-10 p-3">
+                      <i class="bi bi-check-circle text-success fs-4"></i>
+                    </div>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-1">New Online Payment Channels Available</h6>
+                    <p class="text-secondary small mb-1">You can now pay your business taxes and fees through GCash, PayMaya, and major banks' online platforms.</p>
+                    <small class="text-muted">
+                      <i class="bi bi-calendar3 me-1"></i>November 28, 2023
+                    </small>
+                  </div>
+                </div>
+                
+                <!-- Announcement Item 3 -->
+                <div class="d-flex gap-3">
+                  <div class="flex-shrink-0">
+                    <div class="rounded-circle bg-warning bg-opacity-10 p-3">
+                      <i class="bi bi-exclamation-triangle text-warning fs-4"></i>
+                    </div>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-1">System Maintenance Schedule</h6>
+                    <p class="text-secondary small mb-1">ETRACS portal will undergo scheduled maintenance on December 10, 2023, from 2:00 AM to 6:00 AM. Services will be temporarily unavailable.</p>
+                    <small class="text-muted">
+                      <i class="bi bi-calendar3 me-1"></i>November 25, 2023
+                    </small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Quick Links / Help Section -->
+          <div class="col-lg-4">
+            <div class="card mb-3">
+              <div class="card-header">
+                <h5 class="mb-0">
+                  <i class="bi bi-question-circle me-2"></i>Need Help?
+                </h5>
+              </div>
+              <div class="card-body">
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3">
+                    <a href="faq.html" class="text-decoration-none d-flex align-items-center">
+                      <i class="bi bi-patch-question text-primary me-3 fs-5"></i>
+                      <div>
+                        <div class="fw-semibold">Frequently Asked Questions</div>
+                        <small class="text-secondary">Find answers to common questions</small>
+                      </div>
+                    </a>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="text-decoration-none d-flex align-items-center">
+                      <i class="bi bi-file-text text-primary me-3 fs-5"></i>
+                      <div>
+                        <div class="fw-semibold">Requirements Guide</div>
+                        <small class="text-secondary">View required documents</small>
+                      </div>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="text-decoration-none d-flex align-items-center">
+                      <i class="bi bi-telephone text-primary me-3 fs-5"></i>
+                      <div>
+                        <div class="fw-semibold">Contact Support</div>
+                        <small class="text-secondary">Get in touch with us</small>
+                      </div>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Contact Information Card -->
+            <div class="card">
+              <div class="card-header">
+                <h5 class="mb-0">
+                  <i class="bi bi-building me-2"></i>Office Hours
+                </h5>
+              </div>
+              <div class="card-body">
+                <div class="mb-3">
+                  <div class="d-flex align-items-start mb-2">
+                    <i class="bi bi-clock text-primary me-2 mt-1"></i>
+                    <div>
+                      <strong>Monday - Friday</strong><br>
+                      <span class="text-secondary">8:00 AM - 5:00 PM</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <div class="d-flex align-items-start mb-2">
+                    <i class="bi bi-geo-alt text-primary me-2 mt-1"></i>
+                    <div>
+                      <strong>City Hall</strong><br>
+                      <span class="text-secondary">J.C. Aquino Avenue, Butuan City</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div class="d-flex align-items-start">
+                    <i class="bi bi-envelope text-primary me-2 mt-1"></i>
+                    <div>
+                      <strong>Email</strong><br>
+                      <a href="mailto:etracs@butuancity.gov.ph" class="text-decoration-none">etracs@butuancity.gov.ph</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- FAQ Preview Section -->
+      <section class="mb-5">
+        <div class="text-center mb-4">
+          <h2 class="text-gradient">Frequently Asked Questions</h2>
+          <p class="text-secondary">Quick answers to help you get started</p>
+        </div>
+        
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="accordion" id="faqPreviewAccordion">
+              <!-- FAQ Item 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
+                    How do I apply for a new business permit online?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqPreviewAccordion">
+                  <div class="accordion-body">
+                    To apply for a new business permit, click on "New Business" from the main menu or homepage. You'll need to create an account first, then complete the multi-step application form with your business details, upload required documents (DTI registration, valid ID, location clearance), and submit. Processing typically takes 3-5 business days.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ Item 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    What payment methods are accepted?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqPreviewAccordion">
+                  <div class="accordion-body">
+                    We accept multiple payment methods for your convenience: Online Banking (BDO, BPI, Metrobank, etc.), E-Wallets (GCash, PayMaya), Over-the-Counter payments at authorized banks, and Credit/Debit cards. All transactions are secured with 256-bit encryption.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ Item 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    How can I track my application status?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqPreviewAccordion">
+                  <div class="accordion-body">
+                    You can track your application status by clicking "Track Application" in the main menu. Enter your reference number or log into your account to view real-time updates. You'll also receive email and SMS notifications for important status changes.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- FAQ Item 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    What are the requirements for business permit renewal?
+                  </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqPreviewAccordion">
+                  <div class="accordion-body">
+                    For renewal, you'll need: Previous year's business permit, Updated DTI/SEC registration (if applicable), Barangay clearance (renewed), Fire safety inspection certificate (for applicable businesses), and Payment for renewal fees. Most information will be pre-filled from your previous application.
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="text-center mt-4">
+              <a href="faq.html" class="btn btn-outline-primary btn-lg">
+                View All FAQs <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+    </div>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <!-- About Section -->
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5>Butuan City ETRACS</h5>
+          <p class="text-muted">
+            The official online portal for Electronic Tax and Revenue Collection System of Butuan City. Providing efficient and transparent government services to all citizens and businesses.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="new-business.html">New Business</a></li>
+            <li><a href="renewal.html">Renewal</a></li>
+            <li><a href="payment.html">Payment</a></li>
+            <li><a href="tracking.html">Track Application</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        
+        <!-- Resources -->
+        <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="#">Requirements Guide</a></li>
+            <li><a href="#">Document Templates</a></li>
+            <li><a href="#">User Manual</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Information -->
+        <div class="col-lg-3">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-geo-alt me-2"></i>
+              J.C. Aquino Avenue<br>
+              Butuan City, Philippines
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-telephone me-2"></i>
+              (085) 225-0000
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-envelope me-2"></i>
+              <a href="mailto:etracs@butuancity.gov.ph">etracs@butuancity.gov.ph</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="mb-0">
+          &copy; 2023 Butuan City Government. All rights reserved. | 
+          Powered by ETRACS | 
+          <a href="#" class="text-decoration-none">Terms</a> | 
+          <a href="#" class="text-decoration-none">Privacy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <ul class="nav">
+      <li class="nav-item">
+        <a class="nav-link active" href="index.html">
+          <i class="bi bi-house-fill"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="new-business.html">
+          <i class="bi bi-plus-circle"></i>
+          <span>Apply</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="tracking.html">
+          <i class="bi bi-clock-history"></i>
+          <span>Track</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="account.html">
+          <i class="bi bi-person-circle"></i>
+          <span>Account</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- Floating Action Button (Help/Chat) -->
+  <button class="fab" aria-label="Need help? Contact support" title="Need Help?">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+  
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  
+  <!-- Toast Notification Container (dynamically populated) -->
+  <div class="toast-container"></div>
+  
+  <!-- Bootstrap 5.3 JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+  
+</body>
+</html>

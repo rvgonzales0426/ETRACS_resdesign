@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or create an account to access Butuan City ETRACS services">
+  <meta name="keywords" content="Butuan City ETRACS login, register, account">
+  
+  <title>Account Login / Register - Butuan City ETRACS</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <style>
+    /* Additional styles specific to the account page */
+    .account-container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 2rem 0;
+    }
+    
+    .account-card {
+      max-width: 1000px;
+      margin: 0 auto;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    }
+    
+    .account-left {
+      background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+      color: white;
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .account-left::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+      opacity: 0.3;
+      animation: rotate 60s linear infinite;
+    }
+    
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    
+    .account-left-content {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .account-right {
+      padding: 3rem;
+      background: var(--bg-primary);
+    }
+    
+    .tab-buttons {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+      background: var(--bg-secondary);
+      padding: 0.5rem;
+      border-radius: 0.75rem;
+    }
+    
+    .tab-button {
+      flex: 1;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-weight: 500;
+      border-radius: 0.5rem;
+      transition: var(--transition-base);
+      cursor: pointer;
+    }
+    
+    .tab-button.active {
+      background: var(--primary-color);
+      color: white;
+      box-shadow: 0 2px 8px rgba(23, 162, 184, 0.3);
+    }
+    
+    .tab-content-item {
+      display: none;
+    }
+    
+    .tab-content-item.active {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+    
+    .social-login {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .social-button {
+      flex: 1;
+      padding: 0.75rem;
+      border: 2px solid var(--gray-300);
+      background: var(--bg-primary);
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: var(--transition-base);
+      cursor: pointer;
+      font-weight: 500;
+    }
+    
+    .social-button:hover {
+      border-color: var(--primary-color);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    .social-button.google {
+      color: #DB4437;
+    }
+    
+    .social-button.facebook {
+      color: #1877F2;
+    }
+    
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 1.5rem 0;
+      color: var(--text-secondary);
+    }
+    
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      border-bottom: 1px solid var(--gray-300);
+    }
+    
+    .divider span {
+      padding: 0 1rem;
+      font-size: 0.875rem;
+    }
+    
+    .password-requirements {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin-top: 0.5rem;
+    }
+    
+    .password-requirements ul {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0 0;
+    }
+    
+    .password-requirements li {
+      padding: 0.25rem 0;
+    }
+    
+    .password-requirements li i {
+      margin-right: 0.5rem;
+      color: var(--gray-400);
+    }
+    
+    .password-requirements li.valid i {
+      color: var(--success-color);
+    }
+    
+    @media (max-width: 768px) {
+      .account-left {
+        display: none;
+      }
+      
+      .account-right {
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Skip to Main Content -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+  
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-water"></i>
+        <span>Butuan City ETRACS</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="faq.html">FAQ</a>
+          </li>
+          <li class="nav-item">
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content" class="account-container">
+    <div class="container">
+      <div class="account-card">
+        <div class="row g-0">
+          
+          <!-- Left Side - Information Panel -->
+          <div class="col-lg-5 account-left">
+            <div class="account-left-content">
+              <div class="mb-4">
+                <i class="bi bi-shield-check" style="font-size: 4rem;"></i>
+              </div>
+              <h2 class="mb-3">Welcome to ETRACS</h2>
+              <p class="mb-4">Access all government services in one place. Fast, secure, and available 24/7.</p>
+              
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check-circle-fill fs-4"></i>
+                  <div>
+                    <strong>Quick Processing</strong>
+                    <p class="mb-0 opacity-75">Get your permits and licenses processed in days, not weeks.</p>
+                  </div>
+                </div>
+                
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check-circle-fill fs-4"></i>
+                  <div>
+                    <strong>Secure & Private</strong>
+                    <p class="mb-0 opacity-75">Your data is protected with bank-level encryption.</p>
+                  </div>
+                </div>
+                
+                <div class="d-flex align-items-start gap-3">
+                  <i class="bi bi-check-circle-fill fs-4"></i>
+                  <div>
+                    <strong>24/7 Access</strong>
+                    <p class="mb-0 opacity-75">Apply and track your applications anytime, anywhere.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Side - Forms -->
+          <div class="col-lg-7 account-right">
+            
+            <!-- Tab Buttons -->
+            <div class="tab-buttons">
+              <button class="tab-button active" id="loginTab" onclick="switchTab('login')">
+                <i class="bi bi-box-arrow-in-right me-2"></i>Sign In
+              </button>
+              <button class="tab-button" id="registerTab" onclick="switchTab('register')">
+                <i class="bi bi-person-plus me-2"></i>Create Account
+              </button>
+            </div>
+            
+            <!-- Login Form -->
+            <div class="tab-content-item active" id="loginContent">
+              <h3 class="mb-3">Sign in to your account</h3>
+              <p class="text-secondary mb-4">Enter your credentials to access the portal</p>
+              
+              <!-- Social Login Options -->
+              <div class="social-login">
+                <button class="social-button google" type="button">
+                  <i class="bi bi-google"></i>
+                  <span class="d-none d-sm-inline">Google</span>
+                </button>
+                <button class="social-button facebook" type="button">
+                  <i class="bi bi-facebook"></i>
+                  <span class="d-none d-sm-inline">Facebook</span>
+                </button>
+              </div>
+              
+              <div class="divider">
+                <span>Or continue with email</span>
+              </div>
+              
+              <!-- Login Form Fields -->
+              <form class="needs-validation" id="loginForm" novalidate>
+                
+                <!-- Email Field -->
+                <div class="mb-3">
+                  <label for="loginEmail" class="form-label">
+                    Email Address <span class="required">*</span>
+                  </label>
+                  <input 
+                    type="email" 
+                    class="form-control" 
+                    id="loginEmail" 
+                    name="email" 
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  >
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                
+                <!-- Password Field -->
+                <div class="mb-3">
+                  <label for="loginPassword" class="form-label">
+                    Password <span class="required">*</span>
+                  </label>
+                  <div class="password-toggle">
+                    <input 
+                      type="password" 
+                      class="form-control" 
+                      id="loginPassword" 
+                      name="password" 
+                      placeholder="Enter your password"
+                      required
+                      autocomplete="current-password"
+                    >
+                    <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                      <i class="bi bi-eye"></i>
+                    </button>
+                  </div>
+                  <div class="invalid-feedback">Please enter your password.</div>
+                </div>
+                
+                <!-- Remember Me & Forgot Password -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="rememberMe">
+                    <label class="form-check-label" for="rememberMe">
+                      Remember me
+                    </label>
+                  </div>
+                  <a href="#" class="text-decoration-none" onclick="showForgotPassword(); return false;">
+                    Forgot password?
+                  </a>
+                </div>
+                
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary w-100 btn-lg mb-3">
+                  <i class="bi bi-box-arrow-in-right me-2"></i>Sign In
+                </button>
+                
+                <p class="text-center text-secondary mb-0">
+                  Don't have an account? 
+                  <a href="#" class="text-decoration-none fw-semibold" onclick="switchTab('register'); return false;">Create one</a>
+                </p>
+              </form>
+            </div>
+            
+            <!-- Register Form -->
+            <div class="tab-content-item" id="registerContent">
+              <h3 class="mb-3">Create your account</h3>
+              <p class="text-secondary mb-4">Get started with your business applications</p>
+              
+              <!-- Social Registration Options -->
+              <div class="social-login">
+                <button class="social-button google" type="button">
+                  <i class="bi bi-google"></i>
+                  <span class="d-none d-sm-inline">Google</span>
+                </button>
+                <button class="social-button facebook" type="button">
+                  <i class="bi bi-facebook"></i>
+                  <span class="d-none d-sm-inline">Facebook</span>
+                </button>
+              </div>
+              
+              <div class="divider">
+                <span>Or register with email</span>
+              </div>
+              
+              <!-- Registration Form Fields -->
+              <form class="needs-validation" id="registerForm" novalidate>
+                
+                <div class="row">
+                  <!-- First Name -->
+                  <div class="col-md-6 mb-3">
+                    <label for="firstName" class="form-label">
+                      First Name <span class="required">*</span>
+                    </label>
+                    <input 
+                      type="text" 
+                      class="form-control" 
+                      id="firstName" 
+                      name="firstName" 
+                      placeholder="Juan"
+                      required
+                      autocomplete="given-name"
+                    >
+                    <div class="invalid-feedback">First name is required.</div>
+                  </div>
+                  
+                  <!-- Last Name -->
+                  <div class="col-md-6 mb-3">
+                    <label for="lastName" class="form-label">
+                      Last Name <span class="required">*</span>
+                    </label>
+                    <input 
+                      type="text" 
+                      class="form-control" 
+                      id="lastName" 
+                      name="lastName" 
+                      placeholder="Dela Cruz"
+                      required
+                      autocomplete="family-name"
+                    >
+                    <div class="invalid-feedback">Last name is required.</div>
+                  </div>
+                </div>
+                
+                <!-- Email Field -->
+                <div class="mb-3">
+                  <label for="registerEmail" class="form-label">
+                    Email Address <span class="required">*</span>
+                  </label>
+                  <input 
+                    type="email" 
+                    class="form-control" 
+                    id="registerEmail" 
+                    name="email" 
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                  >
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                
+                <!-- Mobile Number -->
+                <div class="mb-3">
+                  <label for="mobileNumber" class="form-label">
+                    Mobile Number <span class="required">*</span>
+                  </label>
+                  <input 
+                    type="tel" 
+                    class="form-control" 
+                    id="mobileNumber" 
+                    name="phone" 
+                    placeholder="09XX XXX XXXX"
+                    required
+                    autocomplete="tel"
+                  >
+                  <div class="invalid-feedback">Please enter a valid Philippine mobile number.</div>
+                  <small class="form-text text-muted">Format: 09XX XXX XXXX or +639XX XXX XXXX</small>
+                </div>
+                
+                <!-- Password Field -->
+                <div class="mb-3">
+                  <label for="registerPassword" class="form-label">
+                    Password <span class="required">*</span>
+                  </label>
+                  <div class="password-toggle">
+                    <input 
+                      type="password" 
+                      class="form-control" 
+                      id="registerPassword" 
+                      name="password" 
+                      placeholder="Create a strong password"
+                      required
+                      autocomplete="new-password"
+                    >
+                    <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                      <i class="bi bi-eye"></i>
+                    </button>
+                  </div>
+                  <div class="invalid-feedback">Password must be at least 8 characters long.</div>
+                  
+                  <!-- Password Strength Indicator -->
+                  <div class="password-strength">
+                    <div class="password-strength-bar">
+                      <div class="password-strength-fill"></div>
+                    </div>
+                    <div class="password-strength-text"></div>
+                  </div>
+                  
+                  <!-- Password Requirements -->
+                  <div class="password-requirements">
+                    <small>Password must contain:</small>
+                    <ul>
+                      <li id="req-length"><i class="bi bi-circle"></i> At least 8 characters</li>
+                      <li id="req-uppercase"><i class="bi bi-circle"></i> One uppercase letter</li>
+                      <li id="req-lowercase"><i class="bi bi-circle"></i> One lowercase letter</li>
+                      <li id="req-number"><i class="bi bi-circle"></i> One number</li>
+                    </ul>
+                  </div>
+                </div>
+                
+                <!-- Confirm Password Field -->
+                <div class="mb-3">
+                  <label for="confirmPassword" class="form-label">
+                    Confirm Password <span class="required">*</span>
+                  </label>
+                  <div class="password-toggle">
+                    <input 
+                      type="password" 
+                      class="form-control" 
+                      id="confirmPassword" 
+                      name="confirmPassword" 
+                      placeholder="Re-enter your password"
+                      required
+                      autocomplete="new-password"
+                    >
+                    <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                      <i class="bi bi-eye"></i>
+                    </button>
+                  </div>
+                  <div class="invalid-feedback">Passwords do not match.</div>
+                </div>
+                
+                <!-- Terms & Conditions -->
+                <div class="mb-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                    <label class="form-check-label" for="agreeTerms">
+                      I agree to the <a href="#" class="text-decoration-none">Terms of Service</a> and <a href="#" class="text-decoration-none">Privacy Policy</a>
+                    </label>
+                    <div class="invalid-feedback">You must agree to the terms and conditions.</div>
+                  </div>
+                </div>
+                
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary w-100 btn-lg mb-3">
+                  <i class="bi bi-person-plus me-2"></i>Create Account
+                </button>
+                
+                <p class="text-center text-secondary mb-0">
+                  Already have an account? 
+                  <a href="#" class="text-decoration-none fw-semibold" onclick="switchTab('login'); return false;">Sign in</a>
+                </p>
+              </form>
+            </div>
+            
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <!-- Success Modal (shown after successful registration) -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="successModalLabel">
+            <i class="bi bi-check-circle-fill me-2"></i>Registration Successful!
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center py-4">
+          <div class="mb-4">
+            <i class="bi bi-envelope-check" style="font-size: 5rem; color: var(--primary-color);"></i>
+          </div>
+          <h5 class="mb-3">Welcome to Butuan City ETRACS!</h5>
+          <p class="text-secondary mb-4">
+            Your account has been created successfully. We've sent a verification email to your registered email address.
+          </p>
+          <p class="text-secondary mb-0">
+            Please check your inbox and verify your email to activate your account.
+          </p>
+        </div>
+        <div class="modal-footer justify-content-center">
+          <button type="button" class="btn btn-primary" onclick="closeModal('successModal'); window.location.href='index.html';">
+            <i class="bi bi-house me-2"></i>Go to Homepage
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Forgot Password Modal -->
+  <div class="modal fade" id="forgotPasswordModal" tabindex="-1" aria-labelledby="forgotPasswordModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="forgotPasswordModalLabel">
+            <i class="bi bi-key me-2"></i>Reset Password
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary mb-4">
+            Enter your email address and we'll send you instructions to reset your password.
+          </p>
+          <form id="forgotPasswordForm">
+            <div class="mb-3">
+              <label for="resetEmail" class="form-label">Email Address</label>
+              <input 
+                type="email" 
+                class="form-control" 
+                id="resetEmail" 
+                placeholder="you@example.com"
+                required
+              >
+            </div>
+            <button type="submit" class="btn btn-primary w-100">
+              <i class="bi bi-send me-2"></i>Send Reset Link
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <ul class="nav">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="bi bi-house-fill"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="new-business.html">
+          <i class="bi bi-plus-circle"></i>
+          <span>Apply</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="tracking.html">
+          <i class="bi bi-clock-history"></i>
+          <span>Track</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link active" href="account.html">
+          <i class="bi bi-person-circle"></i>
+          <span>Account</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  
+  <!-- Toast Notification Container -->
+  <div class="toast-container"></div>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+  
+  <!-- Page-specific JavaScript -->
+  <script>
+    /**
+     * Switch between login and register tabs
+     */
+    function switchTab(tab) {
+      const loginTab = document.getElementById('loginTab');
+      const registerTab = document.getElementById('registerTab');
+      const loginContent = document.getElementById('loginContent');
+      const registerContent = document.getElementById('registerContent');
+      
+      if (tab === 'login') {
+        loginTab.classList.add('active');
+        registerTab.classList.remove('active');
+        loginContent.classList.add('active');
+        registerContent.classList.remove('active');
+      } else {
+        registerTab.classList.add('active');
+        loginTab.classList.remove('active');
+        registerContent.classList.add('active');
+        loginContent.classList.remove('active');
+      }
+    }
+    
+    /**
+     * Show forgot password modal
+     */
+    function showForgotPassword() {
+      const modal = new bootstrap.Modal(document.getElementById('forgotPasswordModal'));
+      modal.show();
+    }
+    
+    /**
+     * Handle login form submission
+     */
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      if (this.checkValidity()) {
+        const email = document.getElementById('loginEmail').value;
+        
+        // Show loading state
+        const submitBtn = this.querySelector('button[type="submit"]');
+        const originalText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Signing in...';
+        
+        // Simulate API call
+        setTimeout(() => {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+          
+          // Show success message and redirect
+          showToast('Success', 'Login successful! Redirecting...', 'success');
+          
+          setTimeout(() => {
+            window.location.href = 'index.html';
+          }, 1500);
+        }, 1500);
+      } else {
+        this.classList.add('was-validated');
+      }
+    });
+    
+    /**
+     * Handle registration form submission
+     */
+    document.getElementById('registerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      if (this.checkValidity()) {
+        // Show loading state
+        const submitBtn = this.querySelector('button[type="submit"]');
+        const originalText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Creating account...';
+        
+        // Simulate API call
+        setTimeout(() => {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+          
+          // Show success modal
+          const modal = new bootstrap.Modal(document.getElementById('successModal'));
+          modal.show();
+        }, 2000);
+      } else {
+        this.classList.add('was-validated');
+      }
+    });
+    
+    /**
+     * Handle forgot password form submission
+     */
+    document.getElementById('forgotPasswordForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const email = document.getElementById('resetEmail').value;
+      
+      // Show loading state
+      const submitBtn = this.querySelector('button[type="submit"]');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Sending...';
+      
+      // Simulate API call
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+        
+        // Close modal and show success message
+        const modal = bootstrap.Modal.getInstance(document.getElementById('forgotPasswordModal'));
+        modal.hide();
+        
+        showToast('Success', `Password reset link sent to ${email}`, 'success');
+      }, 1500);
+    });
+    
+    /**
+     * Real-time password requirements validation
+     */
+    const registerPassword = document.getElementById('registerPassword');
+    if (registerPassword) {
+      registerPassword.addEventListener('input', function() {
+        const password = this.value;
+        
+        // Check each requirement
+        const hasLength = password.length >= 8;
+        const hasUppercase = /[A-Z]/.test(password);
+        const hasLowercase = /[a-z]/.test(password);
+        const hasNumber = /[0-9]/.test(password);
+        
+        // Update UI for each requirement
+        updateRequirement('req-length', hasLength);
+        updateRequirement('req-uppercase', hasUppercase);
+        updateRequirement('req-lowercase', hasLowercase);
+        updateRequirement('req-number', hasNumber);
+      });
+    }
+    
+    /**
+     * Update password requirement indicator
+     */
+    function updateRequirement(id, isValid) {
+      const element = document.getElementById(id);
+      if (element) {
+        const icon = element.querySelector('i');
+        if (isValid) {
+          element.classList.add('valid');
+          icon.className = 'bi bi-check-circle-fill';
+        } else {
+          element.classList.remove('valid');
+          icon.className = 'bi bi-circle';
+        }
+      }
+    }
+  </script>
+  
+</body>
+</html>

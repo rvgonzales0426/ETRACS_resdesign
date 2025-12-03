@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently asked questions about Butuan City ETRACS business permits and services">
+  
+  <title>FAQ - Butuan City ETRACS</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  
+  <!-- Skip to Main Content -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+  
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-water"></i>
+        <span>Butuan City ETRACS</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="new-business.html">New Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="renewal.html">Renewal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="payment.html">Payment</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tracking.html">Track Application</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="account.html">
+              <i class="bi bi-person-circle"></i> Account
+            </a>
+          </li>
+          <li class="nav-item">
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <div class="container">
+      
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">FAQ</li>
+        </ol>
+      </nav>
+      
+      <!-- Page Header -->
+      <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-gradient mb-3">Frequently Asked Questions</h1>
+        <p class="lead text-secondary">Find answers to common questions about our services</p>
+      </div>
+      
+      <!-- Search Bar -->
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+          <div class="input-group input-group-lg">
+            <span class="input-group-text">
+              <i class="bi bi-search"></i>
+            </span>
+            <input 
+              type="text" 
+              class="form-control" 
+              id="faqSearch" 
+              placeholder="Search for questions..."
+              aria-label="Search FAQs"
+            >
+          </div>
+          <div class="text-center mt-3">
+            <small class="text-muted">Try searching: "requirements", "payment", "renewal", "how to apply"</small>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Category Filter -->
+      <div class="row mb-4">
+        <div class="col-12">
+          <div class="d-flex flex-wrap gap-2 justify-content-center">
+            <button class="btn btn-outline-primary active" data-category="all" onclick="filterCategory('all')">
+              <i class="bi bi-grid me-2"></i>All
+            </button>
+            <button class="btn btn-outline-primary" data-category="general" onclick="filterCategory('general')">
+              <i class="bi bi-question-circle me-2"></i>General
+            </button>
+            <button class="btn btn-outline-primary" data-category="requirements" onclick="filterCategory('requirements')">
+              <i class="bi bi-file-text me-2"></i>Requirements
+            </button>
+            <button class="btn btn-outline-primary" data-category="payment" onclick="filterCategory('payment')">
+              <i class="bi bi-credit-card me-2"></i>Payment
+            </button>
+            <button class="btn btn-outline-primary" data-category="renewal" onclick="filterCategory('renewal')">
+              <i class="bi bi-arrow-clockwise me-2"></i>Renewal
+            </button>
+            <button class="btn btn-outline-primary" data-category="technical" onclick="filterCategory('technical')">
+              <i class="bi bi-gear me-2"></i>Technical
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Most Asked Questions Highlight -->
+      <div class="row mb-5">
+        <div class="col-12">
+          <div class="card shadow-sm border-primary">
+            <div class="card-header bg-primary text-white">
+              <h5 class="mb-0">
+                <i class="bi bi-star-fill me-2"></i>Most Asked Questions
+              </h5>
+            </div>
+            <div class="card-body">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <a href="#faq-general-1" class="faq-quick-link" data-bs-toggle="collapse">
+                    <i class="bi bi-chevron-right me-2"></i>What is a business permit and why do I need one?
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="#faq-requirements-1" class="faq-quick-link" data-bs-toggle="collapse">
+                    <i class="bi bi-chevron-right me-2"></i>What are the requirements for new business application?
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="#faq-payment-1" class="faq-quick-link" data-bs-toggle="collapse">
+                    <i class="bi bi-chevron-right me-2"></i>What payment methods are accepted?
+                  </a>
+                </div>
+                <div class="col-md-6">
+                  <a href="#faq-general-4" class="faq-quick-link" data-bs-toggle="collapse">
+                    <i class="bi bi-chevron-right me-2"></i>How long does it take to process my application?
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ Accordion Sections -->
+      
+      <!-- General Questions -->
+      <div class="faq-category mb-5" data-category="general">
+        <h3 class="mb-4">
+          <i class="bi bi-question-circle me-3 text-primary"></i>General Questions
+        </h3>
+        
+        <div class="accordion" id="accordionGeneral">
+          <div class="accordion-item faq-item" data-keywords="business permit definition purpose">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-general-1">
+                What is a business permit and why do I need one?
+              </button>
+            </h2>
+            <div id="faq-general-1" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+              <div class="accordion-body">
+                <p>A business permit, also known as a Mayor's Permit, is a legal document issued by the city government that allows you to operate your business within Butuan City. It certifies that your business complies with local ordinances and regulations.</p>
+                <p class="mb-3">You need a business permit to:</p>
+                <ul>
+                  <li>Legally operate your business in Butuan City</li>
+                  <li>Ensure compliance with local health, safety, and zoning regulations</li>
+                  <li>Contribute to the local economy through proper tax collection</li>
+                  <li>Protect consumers by ensuring businesses meet minimum standards</li>
+                  <li>Open business bank accounts and process legal transactions</li>
+                </ul>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="start apply online first time">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-general-2">
+                How do I start my business permit application online?
+              </button>
+            </h2>
+            <div id="faq-general-2" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+              <div class="accordion-body">
+                <p class="mb-3">Follow these simple steps to apply online:</p>
+                <ol>
+                  <li><strong>Create an Account:</strong> Click on "Account" in the navigation menu and register with your email address.</li>
+                  <li><strong>Verify Your Email:</strong> Check your inbox for a verification link and activate your account.</li>
+                  <li><strong>Login:</strong> Sign in with your registered email and password.</li>
+                  <li><strong>Start Application:</strong> Click on "New Business" and fill out the application form.</li>
+                  <li><strong>Upload Documents:</strong> Prepare and upload all required documents in PDF or image format.</li>
+                  <li><strong>Submit:</strong> Review your information and submit the application.</li>
+                  <li><strong>Track Status:</strong> Use the "Track Application" page to monitor your application progress.</li>
+                </ol>
+                <div class="alert alert-info mb-3">
+                  <i class="bi bi-lightbulb me-2"></i>
+                  <strong>Tip:</strong> Your progress is automatically saved every 30 seconds, so you can complete the form at your own pace.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="office location address hours operation">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-general-3">
+                Where is the ETRACS office located and what are the office hours?
+              </button>
+            </h2>
+            <div id="faq-general-3" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <h6><i class="bi bi-geo-alt me-2 text-primary"></i>Office Address</h6>
+                    <p class="mb-0">
+                      City Treasury Office<br>
+                      Butuan City Hall, J.C. Aquino Avenue<br>
+                      Barangay Diego Silang, Butuan City 8600
+                    </p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <h6><i class="bi bi-clock me-2 text-primary"></i>Office Hours</h6>
+                    <p class="mb-0">
+                      Monday to Friday: 8:00 AM - 5:00 PM<br>
+                      Lunch Break: 12:00 PM - 1:00 PM<br>
+                      Closed on weekends and holidays
+                    </p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <h6><i class="bi bi-telephone me-2 text-primary"></i>Contact Number</h6>
+                    <p class="mb-0">(085) 225-0000</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <h6><i class="bi bi-envelope me-2 text-primary"></i>Email Address</h6>
+                    <p class="mb-0">etracs@butuancity.gov.ph</p>
+                  </div>
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="processing time how long wait duration">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-general-4">
+                How long does it take to process my application?
+              </button>
+            </h2>
+            <div id="faq-general-4" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+              <div class="accordion-body">
+                <p class="mb-3">Processing times vary depending on the type of application:</p>
+                <table class="table table-sm">
+                  <thead>
+                    <tr>
+                      <th>Application Type</th>
+                      <th>Processing Time</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>New Business Permit</td>
+                      <td><span class="badge bg-info">7-10 business days</span></td>
+                    </tr>
+                    <tr>
+                      <td>Business Renewal (Quick)</td>
+                      <td><span class="badge bg-success">2-3 business days</span></td>
+                    </tr>
+                    <tr>
+                      <td>Business Renewal (with Amendments)</td>
+                      <td><span class="badge bg-warning text-dark">5-7 business days</span></td>
+                    </tr>
+                    <tr>
+                      <td>Amendment Only</td>
+                      <td><span class="badge bg-info">5-7 business days</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="alert alert-info">
+                  <i class="bi bi-info-circle me-2"></i>
+                  Processing may take longer during peak seasons (January-February renewal period) or if there are issues with your submitted documents.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Requirements -->
+      <div class="faq-category mb-5" data-category="requirements">
+        <h3 class="mb-4">
+          <i class="bi bi-file-text me-3 text-primary"></i>Requirements & Documents
+        </h3>
+        
+        <div class="accordion" id="accordionRequirements">
+          <div class="accordion-item faq-item" data-keywords="requirements documents needed new business">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-requirements-1">
+                What are the requirements for new business application?
+              </button>
+            </h2>
+            <div id="faq-requirements-1" class="accordion-collapse collapse" data-bs-parent="#accordionRequirements">
+              <div class="accordion-body">
+                <p class="mb-3">For new business permit applications, you need to submit the following documents:</p>
+                <ul class="mb-3">
+                  <li><strong>DTI Registration Certificate</strong> (for sole proprietorship) or SEC Registration (for corporation/partnership)</li>
+                  <li><strong>BIR Certificate of Registration</strong> (Form 2303)</li>
+                  <li><strong>Barangay Business Clearance</strong> (latest)</li>
+                  <li><strong>Contract of Lease</strong> (if renting) or <strong>Proof of Ownership</strong> (if owned)</li>
+                  <li><strong>Location Plan/Vicinity Map</strong> of the business establishment</li>
+                  <li><strong>Valid Government ID</strong> of the owner/authorized representative</li>
+                  <li><strong>Building Permit</strong> (if applicable)</li>
+                  <li><strong>Fire Safety Inspection Certificate</strong> (for certain business types)</li>
+                  <li><strong>Sanitary Permit</strong> (for food-related businesses)</li>
+                </ul>
+                <div class="alert alert-warning">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  All documents must be clear, readable, and in PDF or image format (JPG, PNG). Maximum file size is 5MB per document.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="requirements renewal documents needed">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-requirements-2">
+                What documents do I need for business permit renewal?
+              </button>
+            </h2>
+            <div id="faq-requirements-2" class="accordion-collapse collapse" data-bs-parent="#accordionRequirements">
+              <div class="accordion-body">
+                <p class="mb-3">For permit renewal, you'll need:</p>
+                <h6>Quick Renewal (No Changes):</h6>
+                <ul class="mb-3">
+                  <li>Previous Business Permit</li>
+                  <li>Latest Barangay Clearance</li>
+                  <li>Proof of tax payment for the previous year</li>
+                </ul>
+                <h6>Renewal with Amendments:</h6>
+                <ul class="mb-3">
+                  <li>All documents listed above</li>
+                  <li>Plus any documents related to the changes (e.g., new lease contract if location changed, amended DTI certificate, etc.)</li>
+                </ul>
+                <div class="alert alert-info">
+                  <i class="bi bi-lightbulb me-2"></i>
+                  <strong>Tip:</strong> Start your renewal process early (November-December) to avoid the rush in January-February.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="file format upload pdf jpg png size">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-requirements-3">
+                What file formats are accepted for document uploads?
+              </button>
+            </h2>
+            <div id="faq-requirements-3" class="accordion-collapse collapse" data-bs-parent="#accordionRequirements">
+              <div class="accordion-body">
+                <p class="mb-3">We accept the following file formats for document uploads:</p>
+                <ul class="mb-3">
+                  <li><strong>PDF</strong> (.pdf) - Recommended for multi-page documents</li>
+                  <li><strong>JPEG</strong> (.jpg, .jpeg) - For scanned images</li>
+                  <li><strong>PNG</strong> (.png) - For high-quality images</li>
+                </ul>
+                <h6>File Requirements:</h6>
+                <ul class="mb-3">
+                  <li><strong>Maximum file size:</strong> 5MB per document</li>
+                  <li><strong>Resolution:</strong> At least 300 DPI for clarity</li>
+                  <li><strong>Color:</strong> Color or grayscale (avoid pure black and white scans)</li>
+                  <li>Documents must be <strong>complete, legible, and unaltered</strong></li>
+                </ul>
+                <div class="alert alert-warning">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  Files exceeding 5MB will be rejected. Please compress or split large files before uploading.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Payment Questions -->
+      <div class="faq-category mb-5" data-category="payment">
+        <h3 class="mb-4">
+          <i class="bi bi-credit-card me-3 text-primary"></i>Payment & Fees
+        </h3>
+        
+        <div class="accordion" id="accordionPayment">
+          <div class="accordion-item faq-item" data-keywords="payment methods accepted gcash paymaya bank online">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-payment-1">
+                What payment methods are accepted?
+              </button>
+            </h2>
+            <div id="faq-payment-1" class="accordion-collapse collapse" data-bs-parent="#accordionPayment">
+              <div class="accordion-body">
+                <p class="mb-3">We offer multiple convenient payment options:</p>
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <h6><i class="bi bi-bank me-2 text-primary"></i>Online Banking</h6>
+                    <ul>
+                      <li>BDO Unibank</li>
+                      <li>BPI</li>
+                      <li>Metrobank</li>
+                      <li>Landbank</li>
+                      <li>UnionBank</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <h6><i class="bi bi-wallet2 me-2 text-primary"></i>E-Wallets</h6>
+                    <ul>
+                      <li>GCash</li>
+                      <li>PayMaya</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <h6><i class="bi bi-credit-card me-2 text-primary"></i>Cards</h6>
+                    <ul>
+                      <li>Visa</li>
+                      <li>Mastercard</li>
+                      <li>JCB</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <h6><i class="bi bi-shop me-2 text-primary"></i>Over-the-Counter</h6>
+                    <ul>
+                      <li>7-Eleven</li>
+                      <li>SM Payment Centers</li>
+                      <li>Bayad Center</li>
+                      <li>Cebuana Lhuillier</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="alert alert-success">
+                  <i class="bi bi-shield-check me-2"></i>
+                  All online transactions are secured with 256-bit SSL encryption for your protection.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="fees cost how much price">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-payment-2">
+                How much are the business permit fees?
+              </button>
+            </h2>
+            <div id="faq-payment-2" class="accordion-collapse collapse" data-bs-parent="#accordionPayment">
+              <div class="accordion-body">
+                <p class="mb-3">Business permit fees vary based on several factors:</p>
+                <ul class="mb-3">
+                  <li>Type of business</li>
+                  <li>Location and floor area</li>
+                  <li>Gross receipts or capitalization</li>
+                  <li>Number of employees</li>
+                  <li>Additional permits required (e.g., sanitary, fire safety)</li>
+                </ul>
+                <p class="mb-3"><strong>Common fee components include:</strong></p>
+                <ul class="mb-3">
+                  <li>Mayor's Permit Fee</li>
+                  <li>Business Tax</li>
+                  <li>Sanitary Inspection Fee</li>
+                  <li>Fire Safety Inspection Fee</li>
+                  <li>Zoning Clearance Fee</li>
+                  <li>Garbage Fee</li>
+                  <li>Signboard Tax (if applicable)</li>
+                </ul>
+                <div class="alert alert-info">
+                  <i class="bi bi-info-circle me-2"></i>
+                  The exact amount will be calculated based on your application details. You'll see a detailed fee breakdown before payment.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="payment confirmation receipt proof">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-payment-3">
+                How will I receive my payment confirmation?
+              </button>
+            </h2>
+            <div id="faq-payment-3" class="accordion-collapse collapse" data-bs-parent="#accordionPayment">
+              <div class="accordion-body">
+                <p class="mb-3">After successful payment, you will receive:</p>
+                <ol class="mb-3">
+                  <li><strong>Instant On-Screen Confirmation</strong> with transaction details</li>
+                  <li><strong>Email Receipt</strong> sent to your registered email address within 5 minutes</li>
+                  <li><strong>SMS Notification</strong> to your registered mobile number</li>
+                  <li><strong>Downloadable PDF Receipt</strong> available in your account dashboard</li>
+                </ol>
+                <p class="mb-3">Your receipt will include:</p>
+                <ul class="mb-3">
+                  <li>Transaction ID</li>
+                  <li>Reference Number</li>
+                  <li>Date and time of payment</li>
+                  <li>Amount paid</li>
+                  <li>Payment method used</li>
+                  <li>Official Receipt Number</li>
+                </ul>
+                <div class="alert alert-warning">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  Please keep your receipt for your records. You may need it for permit pickup or future reference.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Renewal Questions -->
+      <div class="faq-category mb-5" data-category="renewal">
+        <h3 class="mb-4">
+          <i class="bi bi-arrow-clockwise me-3 text-primary"></i>Renewal Process
+        </h3>
+        
+        <div class="accordion" id="accordionRenewal">
+          <div class="accordion-item faq-item" data-keywords="when renew permit deadline">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-renewal-1">
+                When should I renew my business permit?
+              </button>
+            </h2>
+            <div id="faq-renewal-1" class="accordion-collapse collapse" data-bs-parent="#accordionRenewal">
+              <div class="accordion-body">
+                <p class="mb-3">Business permits must be renewed annually:</p>
+                <ul class="mb-3">
+                  <li><strong>Renewal Period:</strong> January 1 - January 31 of each year</li>
+                  <li><strong>Grace Period:</strong> Up to February 28 (with surcharge)</li>
+                  <li><strong>Recommended:</strong> Start renewal in November-December to avoid rush</li>
+                </ul>
+                <div class="alert alert-warning mb-3">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  <strong>Important:</strong> Operating without a valid permit may result in penalties and possible closure of business.
+                </div>
+                <p class="mb-3"><strong>Surcharges for late renewal:</strong></p>
+                <ul class="mb-3">
+                  <li>February 1-28: 25% surcharge</li>
+                  <li>After February: 25% surcharge + 2% interest per month</li>
+                </ul>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="quick renewal no changes same">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-renewal-2">
+                What is Quick Renewal and how does it work?
+              </button>
+            </h2>
+            <div id="faq-renewal-2" class="accordion-collapse collapse" data-bs-parent="#accordionRenewal">
+              <div class="accordion-body">
+                <p class="mb-3"><strong>Quick Renewal</strong> is a fast-track option for businesses with no changes to their previous permit information.</p>
+                <h6>Eligibility for Quick Renewal:</h6>
+                <ul class="mb-3">
+                  <li>No change in business name</li>
+                  <li>No change in business location</li>
+                  <li>No change in owner/authorized representative</li>
+                  <li>No change in business activities or lines</li>
+                  <li>No outstanding violations or penalties</li>
+                </ul>
+                <h6>Benefits:</h6>
+                <ul class="mb-3">
+                  <li>✓ Faster processing (2-3 business days)</li>
+                  <li>✓ Fewer document requirements</li>
+                  <li>✓ Simpler application process</li>
+                  <li>✓ Lower processing fees</li>
+                </ul>
+                <div class="alert alert-info">
+                  <i class="bi bi-lightbulb me-2"></i>
+                  If any information has changed, please use "Renewal with Amendments" option to update your details.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Technical Support -->
+      <div class="faq-category mb-5" data-category="technical">
+        <h3 class="mb-4">
+          <i class="bi bi-gear me-3 text-primary"></i>Technical Support
+        </h3>
+        
+        <div class="accordion" id="accordionTechnical">
+          <div class="accordion-item faq-item" data-keywords="forgot password reset account login">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-technical-1">
+                I forgot my password. How can I reset it?
+              </button>
+            </h2>
+            <div id="faq-technical-1" class="accordion-collapse collapse" data-bs-parent="#accordionTechnical">
+              <div class="accordion-body">
+                <p class="mb-3">To reset your password:</p>
+                <ol class="mb-3">
+                  <li>Go to the <a href="account.html">Account Login</a> page</li>
+                  <li>Click on "Forgot Password?" link below the login form</li>
+                  <li>Enter your registered email address</li>
+                  <li>Check your email inbox for the password reset link</li>
+                  <li>Click the link and create a new password</li>
+                  <li>Login with your new password</li>
+                </ol>
+                <div class="alert alert-info mb-3">
+                  <i class="bi bi-info-circle me-2"></i>
+                  The password reset link expires after 24 hours. If you don't receive the email, check your spam folder or request a new link.
+                </div>
+                <p class="small text-muted mb-0">
+                  Still having trouble? Contact our support team at <a href="mailto:etracs@butuancity.gov.ph">etracs@butuancity.gov.ph</a>
+                </p>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="browser supported compatible chrome firefox safari">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-technical-2">
+                What browsers are supported?
+              </button>
+            </h2>
+            <div id="faq-technical-2" class="accordion-collapse collapse" data-bs-parent="#accordionTechnical">
+              <div class="accordion-body">
+                <p class="mb-3">ETRACS Online works best with modern web browsers. We support:</p>
+                <ul class="mb-3">
+                  <li><strong>Google Chrome</strong> (version 90 or later) - Recommended</li>
+                  <li><strong>Mozilla Firefox</strong> (version 88 or later)</li>
+                  <li><strong>Microsoft Edge</strong> (version 90 or later)</li>
+                  <li><strong>Safari</strong> (version 14 or later) - For Mac/iOS users</li>
+                </ul>
+                <h6 class="mb-2">For the best experience:</h6>
+                <ul class="mb-3">
+                  <li>Keep your browser updated to the latest version</li>
+                  <li>Enable JavaScript</li>
+                  <li>Enable cookies</li>
+                  <li>Use a stable internet connection</li>
+                  <li>Clear browser cache if experiencing issues</li>
+                </ul>
+                <div class="alert alert-warning">
+                  <i class="bi bi-exclamation-triangle me-2"></i>
+                  Internet Explorer is not supported. Please use a modern browser for security and compatibility.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="accordion-item faq-item" data-keywords="save draft progress lost resume">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-technical-3">
+                Can I save my application progress and continue later?
+              </button>
+            </h2>
+            <div id="faq-technical-3" class="accordion-collapse collapse" data-bs-parent="#accordionTechnical">
+              <div class="accordion-body">
+                <p class="mb-3">Yes! Our system automatically saves your progress:</p>
+                <ul class="mb-3">
+                  <li><strong>Auto-save:</strong> Every 30 seconds while you're filling out the form</li>
+                  <li><strong>Manual save:</strong> Click "Save Draft" button at any time</li>
+                  <li><strong>Resume anytime:</strong> Your data is stored securely in your account</li>
+                </ul>
+                <h6 class="mb-2">To resume your application:</h6>
+                <ol class="mb-3">
+                  <li>Login to your account</li>
+                  <li>Go to the application page you were working on</li>
+                  <li>Your previously entered information will be automatically loaded</li>
+                  <li>Continue where you left off</li>
+                </ol>
+                <div class="alert alert-info">
+                  <i class="bi bi-info-circle me-2"></i>
+                  Saved drafts are kept for 30 days. Make sure to submit your application within this period.
+                </div>
+                <div class="faq-feedback">
+                  <p class="small text-muted mb-2">Was this helpful?</p>
+                  <button class="btn btn-sm btn-outline-success me-2" onclick="giveFeedback(this, 'yes')">
+                    <i class="bi bi-hand-thumbs-up me-1"></i>Yes
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger" onclick="giveFeedback(this, 'no')">
+                    <i class="bi bi-hand-thumbs-down me-1"></i>No
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Contact Support Card -->
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="card shadow-sm border-primary">
+            <div class="card-body text-center p-5">
+              <i class="bi bi-headset fs-1 text-primary mb-3"></i>
+              <h4 class="mb-3">Still Need Help?</h4>
+              <p class="text-secondary mb-4">
+                Can't find the answer you're looking for? Our support team is here to assist you.
+              </p>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="d-grid">
+                    <a href="tel:+6385225000" class="btn btn-primary">
+                      <i class="bi bi-telephone me-2"></i>Call Us
+                    </a>
+                  </div>
+                  <small class="text-muted d-block mt-2">(085) 225-0000</small>
+                </div>
+                <div class="col-md-4">
+                  <div class="d-grid">
+                    <a href="mailto:etracs@butuancity.gov.ph" class="btn btn-primary">
+                      <i class="bi bi-envelope me-2"></i>Email Us
+                    </a>
+                  </div>
+                  <small class="text-muted d-block mt-2">etracs@butuancity.gov.ph</small>
+                </div>
+                <div class="col-md-4">
+                  <div class="d-grid">
+                    <button class="btn btn-primary" onclick="openLiveChat()">
+                      <i class="bi bi-chat-dots me-2"></i>Live Chat
+                    </button>
+                  </div>
+                  <small class="text-muted d-block mt-2">Available 8AM-5PM</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5>Butuan City ETRACS</h5>
+          <p class="text-muted">Official online portal for business permits and tax services.</p>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-business.html">New Business</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-telephone me-2"></i>(085) 225-0000
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-envelope me-2"></i>
+              <a href="mailto:etracs@butuancity.gov.ph">etracs@butuancity.gov.ph</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2023 Butuan City Government. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <ul class="nav">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="bi bi-house-fill"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="new-business.html">
+          <i class="bi bi-plus-circle"></i>
+          <span>Apply</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="tracking.html">
+          <i class="bi bi-clock-history"></i>
+          <span>Track</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="account.html">
+          <i class="bi bi-person-circle"></i>
+          <span>Account</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- FAB -->
+  <button class="fab" aria-label="Need help?">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+  
+  <!-- Page-specific JavaScript -->
+  <script>
+    /**
+     * FAQ Search functionality
+     */
+    document.getElementById('faqSearch').addEventListener('input', function() {
+      const searchTerm = this.value.toLowerCase();
+      const faqItems = document.querySelectorAll('.faq-item');
+      let visibleCount = 0;
+      
+      faqItems.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const keywords = item.dataset.keywords || '';
+        
+        if (text.includes(searchTerm) || keywords.includes(searchTerm)) {
+          item.style.display = '';
+          visibleCount++;
+        } else {
+          item.style.display = 'none';
+        }
+      });
+      
+      // Show/hide categories based on visible items
+      document.querySelectorAll('.faq-category').forEach(category => {
+        const visibleItems = category.querySelectorAll('.faq-item[style=""]').length;
+        if (visibleItems === 0) {
+          category.style.display = 'none';
+        } else {
+          category.style.display = '';
+        }
+      });
+    });
+    
+    /**
+     * Category filter functionality
+     */
+    function filterCategory(category) {
+      // Update active button
+      document.querySelectorAll('[data-category]').forEach(btn => {
+        if (btn.tagName === 'BUTTON') {
+          btn.classList.remove('active');
+        }
+      });
+      event.target.classList.add('active');
+      
+      // Show/hide categories
+      const categories = document.querySelectorAll('.faq-category');
+      
+      if (category === 'all') {
+        categories.forEach(cat => {
+          cat.style.display = '';
+        });
+      } else {
+        categories.forEach(cat => {
+          if (cat.dataset.category === category) {
+            cat.style.display = '';
+          } else {
+            cat.style.display = 'none';
+          }
+        });
+      }
+      
+      // Scroll to top of FAQ section
+      window.scrollTo({
+        top: document.querySelector('.faq-category').offsetTop - 100,
+        behavior: 'smooth'
+      });
+    }
+    
+    /**
+     * Give feedback on FAQ item
+     */
+    function giveFeedback(button, type) {
+      const feedbackDiv = button.closest('.faq-feedback');
+      const buttons = feedbackDiv.querySelectorAll('button');
+      
+      // Disable buttons
+      buttons.forEach(btn => btn.disabled = true);
+      
+      // Show thank you message
+      feedbackDiv.innerHTML = `
+        <div class="alert alert-success mb-0">
+          <i class="bi bi-check-circle me-2"></i>
+          Thank you for your feedback!
+        </div>
+      `;
+      
+      // Simulate sending feedback
+      showToast('Success', 'Your feedback has been recorded. Thank you!', 'success');
+    }
+    
+    /**
+     * Open live chat (simulated)
+     */
+    function openLiveChat() {
+      showToast('Info', 'Opening live chat...', 'info');
+      // In production, this would open a chat widget
+      setTimeout(() => {
+        showToast('Info', 'Live chat feature coming soon! Please use email or phone for now.', 'info');
+      }, 1000);
+    }
+  </script>
+  
+</body>
+</html>

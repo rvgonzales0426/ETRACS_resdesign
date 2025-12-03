@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pay your business permit fees and taxes online in Butuan City ETRACS">
+  
+  <title>Payment & Billing - Butuan City ETRACS</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  
+  <!-- Skip to Main Content -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+  
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-water"></i>
+        <span>Butuan City ETRACS</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="new-business.html">New Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="renewal.html">Renewal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="payment.html">Payment</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tracking.html">Track Application</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="account.html">
+              <i class="bi bi-person-circle"></i> Account
+            </a>
+          </li>
+          <li class="nav-item">
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <div class="container">
+      
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Payment & Billing</li>
+        </ol>
+      </nav>
+      
+      <!-- Page Header -->
+      <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-gradient mb-3">Payment & Billing</h1>
+        <p class="lead text-secondary">Complete your payment securely and conveniently</p>
+      </div>
+      
+      <div class="row">
+        <!-- Left Column: Billing Summary & Payment History -->
+        <div class="col-lg-8 mb-4">
+          
+          <!-- Billing Summary -->
+          <div class="card shadow-sm mb-4">
+            <div class="card-header">
+              <h5 class="mb-0">
+                <i class="bi bi-file-earmark-text me-2"></i>Billing Summary
+              </h5>
+            </div>
+            <div class="card-body">
+              
+              <!-- Application Info -->
+              <div class="alert alert-info d-flex align-items-start mb-4">
+                <i class="bi bi-info-circle fs-4 me-3"></i>
+                <div>
+                  <strong>Reference Number:</strong> BCC-1700987654321-003<br>
+                  <strong>Business Name:</strong> Pedro's Hardware Store<br>
+                  <strong>Application Type:</strong> New Business Permit
+                </div>
+              </div>
+              
+              <!-- Fee Breakdown Table -->
+              <div class="table-responsive">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Fee Description</th>
+                      <th class="text-end">Amount</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <strong>Mayor's Permit Fee</strong>
+                        <br>
+                        <small class="text-muted">Annual business permit</small>
+                      </td>
+                      <td class="text-end">₱ 2,500.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Sanitary Inspection Fee</strong>
+                        <br>
+                        <small class="text-muted">Health certificate and inspection</small>
+                      </td>
+                      <td class="text-end">₱ 500.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Fire Safety Inspection Fee</strong>
+                        <br>
+                        <small class="text-muted">Bureau of Fire Protection clearance</small>
+                      </td>
+                      <td class="text-end">₱ 350.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Zoning Clearance Fee</strong>
+                        <br>
+                        <small class="text-muted">Land use compliance</small>
+                      </td>
+                      <td class="text-end">₱ 200.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Business Tax</strong>
+                        <br>
+                        <small class="text-muted">Local business tax (based on gross receipts)</small>
+                      </td>
+                      <td class="text-end">₱ 3,450.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Garbage Fee</strong>
+                        <br>
+                        <small class="text-muted">Annual waste management fee</small>
+                      </td>
+                      <td class="text-end">₱ 600.00</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Signboard Tax</strong>
+                        <br>
+                        <small class="text-muted">For business signage</small>
+                      </td>
+                      <td class="text-end">₱ 150.00</td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr class="table-secondary">
+                      <th>Subtotal</th>
+                      <th class="text-end">₱ 7,750.00</th>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>Processing Fee</strong>
+                        <br>
+                        <small class="text-muted">Administrative charges</small>
+                      </td>
+                      <td class="text-end">₱ 100.00</td>
+                    </tr>
+                    <tr class="table-primary">
+                      <th class="fs-5">
+                        <i class="bi bi-calculator me-2"></i>Total Amount Due
+                      </th>
+                      <th class="text-end fs-4 text-primary">₱ 7,850.00</th>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
+              
+              <!-- Due Date Notice -->
+              <div class="alert alert-warning d-flex align-items-center mb-0">
+                <i class="bi bi-clock-history fs-4 me-3"></i>
+                <div>
+                  <strong>Payment Deadline:</strong> December 15, 2023<br>
+                  <small>Please settle your payment before the deadline to avoid penalties.</small>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+          
+          <!-- Payment History -->
+          <div class="card shadow-sm">
+            <div class="card-header">
+              <h5 class="mb-0">
+                <i class="bi bi-clock-history me-2"></i>Payment History
+              </h5>
+            </div>
+            <div class="card-body">
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-marker">
+                    <i class="bi bi-check"></i>
+                  </div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">Nov 25, 2023 - 3:45 PM</div>
+                    <div class="timeline-title">Business Permit Renewal (2022)</div>
+                    <div class="timeline-description">
+                      <strong>Amount:</strong> ₱ 6,250.00<br>
+                      <strong>Payment Method:</strong> GCash<br>
+                      <strong>Status:</strong> <span class="badge bg-success">Completed</span>
+                    </div>
+                    <button class="btn btn-sm btn-outline-primary mt-2" onclick="downloadReceipt('2022')">
+                      <i class="bi bi-download me-1"></i>Download Receipt
+                    </button>
+                  </div>
+                </div>
+                
+                <div class="timeline-item">
+                  <div class="timeline-marker">
+                    <i class="bi bi-check"></i>
+                  </div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">Oct 10, 2023 - 11:20 AM</div>
+                    <div class="timeline-title">Real Property Tax (Q3 2023)</div>
+                    <div class="timeline-description">
+                      <strong>Amount:</strong> ₱ 4,800.00<br>
+                      <strong>Payment Method:</strong> Bank Transfer<br>
+                      <strong>Status:</strong> <span class="badge bg-success">Completed</span>
+                    </div>
+                    <button class="btn btn-sm btn-outline-primary mt-2" onclick="downloadReceipt('Q32023')">
+                      <i class="bi bi-download me-1"></i>Download Receipt
+                    </button>
+                  </div>
+                </div>
+                
+                <div class="timeline-item">
+                  <div class="timeline-marker">
+                    <i class="bi bi-check"></i>
+                  </div>
+                  <div class="timeline-content">
+                    <div class="timeline-date">Sep 5, 2023 - 9:15 AM</div>
+                    <div class="timeline-title">Amendment Fee</div>
+                    <div class="timeline-description">
+                      <strong>Amount:</strong> ₱ 1,500.00<br>
+                      <strong>Payment Method:</strong> Over-the-Counter<br>
+                      <strong>Status:</strong> <span class="badge bg-success">Completed</span>
+                    </div>
+                    <button class="btn btn-sm btn-outline-primary mt-2" onclick="downloadReceipt('AMEND-2023')">
+                      <i class="bi bi-download me-1"></i>Download Receipt
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Right Column: Payment Methods -->
+        <div class="col-lg-4">
+          
+          <!-- Payment Methods Card -->
+          <div class="card shadow-sm sticky-top" style="top: 100px;">
+            <div class="card-header">
+              <h5 class="mb-0">
+                <i class="bi bi-credit-card me-2"></i>Payment Methods
+              </h5>
+            </div>
+            <div class="card-body">
+              <p class="text-muted small mb-4">Choose your preferred payment method</p>
+              
+              <!-- Online Banking -->
+              <div class="payment-method" data-method="bank" onclick="selectPaymentMethod('bank')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon bg-primary">
+                    <i class="bi bi-bank"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">Online Banking</h6>
+                    <small class="text-muted">BDO, BPI, Metrobank, Landbank</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <!-- GCash -->
+              <div class="payment-method" data-method="gcash" onclick="selectPaymentMethod('gcash')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon" style="background-color: #007DFE;">
+                    <i class="bi bi-wallet2"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">GCash</h6>
+                    <small class="text-muted">Pay via GCash wallet</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <!-- PayMaya -->
+              <div class="payment-method" data-method="paymaya" onclick="selectPaymentMethod('paymaya')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon" style="background-color: #00C853;">
+                    <i class="bi bi-wallet2"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">PayMaya</h6>
+                    <small class="text-muted">Pay via PayMaya wallet</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <!-- Credit/Debit Card -->
+              <div class="payment-method" data-method="card" onclick="selectPaymentMethod('card')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon bg-success">
+                    <i class="bi bi-credit-card-2-front"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">Credit/Debit Card</h6>
+                    <small class="text-muted">Visa, Mastercard, JCB</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <!-- Over-the-Counter -->
+              <div class="payment-method" data-method="otc" onclick="selectPaymentMethod('otc')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon bg-warning">
+                    <i class="bi bi-shop"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">Over-the-Counter</h6>
+                    <small class="text-muted">7-Eleven, SM, Bayad Center</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <!-- Bank Deposit -->
+              <div class="payment-method" data-method="deposit" onclick="selectPaymentMethod('deposit')">
+                <div class="d-flex align-items-center">
+                  <div class="payment-icon bg-info">
+                    <i class="bi bi-building"></i>
+                  </div>
+                  <div class="flex-grow-1">
+                    <h6 class="mb-0">Bank Deposit</h6>
+                    <small class="text-muted">Direct bank deposit</small>
+                  </div>
+                  <i class="bi bi-chevron-right"></i>
+                </div>
+              </div>
+              
+              <hr class="my-4">
+              
+              <!-- Amount Summary -->
+              <div class="d-flex justify-content-between mb-3">
+                <span class="text-muted">Total Amount:</span>
+                <strong class="fs-5 text-primary">₱ 7,850.00</strong>
+              </div>
+              
+              <button class="btn btn-primary btn-lg w-100" id="proceedPaymentBtn" disabled>
+                <i class="bi bi-lock-fill me-2"></i>Proceed to Payment
+              </button>
+              
+              <!-- Security Notice -->
+              <div class="text-center mt-3">
+                <small class="text-muted">
+                  <i class="bi bi-shield-check me-1"></i>
+                  Secured by 256-bit SSL encryption
+                </small>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Help Card -->
+          <div class="card shadow-sm mt-4">
+            <div class="card-body">
+              <h6 class="mb-3">
+                <i class="bi bi-question-circle me-2"></i>Need Help?
+              </h6>
+              <p class="small text-muted mb-3">Having trouble with payment? Contact our support team:</p>
+              <div class="d-grid gap-2">
+                <a href="tel:+6385225000" class="btn btn-outline-primary btn-sm">
+                  <i class="bi bi-telephone me-2"></i>Call Us
+                </a>
+                <a href="mailto:etracs@butuancity.gov.ph" class="btn btn-outline-primary btn-sm">
+                  <i class="bi bi-envelope me-2"></i>Email Support
+                </a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </main>
+  
+  <!-- Payment Gateway Modal -->
+  <div class="modal fade" id="paymentModal" tabindex="-1" aria-labelledby="paymentModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="paymentModalLabel">
+            <i class="bi bi-credit-card me-2"></i>Complete Payment
+          </h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="paymentModalBody">
+          <!-- Content will be dynamically loaded based on payment method -->
+          
+          <!-- Online Banking Form -->
+          <div id="bankForm" class="payment-form" style="display: none;">
+            <form>
+              <div class="mb-3">
+                <label for="bankSelect" class="form-label">Select Bank</label>
+                <select class="form-select" id="bankSelect" required>
+                  <option value="">Choose your bank...</option>
+                  <option value="bdo">BDO Unibank</option>
+                  <option value="bpi">Bank of the Philippine Islands (BPI)</option>
+                  <option value="metrobank">Metrobank</option>
+                  <option value="landbank">Landbank</option>
+                  <option value="unionbank">UnionBank</option>
+                  <option value="securitybank">Security Bank</option>
+                </select>
+              </div>
+              <div class="alert alert-info">
+                <small>
+                  <i class="bi bi-info-circle me-2"></i>
+                  You will be redirected to your bank's online banking portal to complete the payment.
+                </small>
+              </div>
+            </form>
+          </div>
+          
+          <!-- GCash Form -->
+          <div id="gcashForm" class="payment-form" style="display: none;">
+            <form>
+              <div class="mb-3">
+                <label for="gcashNumber" class="form-label">GCash Mobile Number</label>
+                <input type="tel" class="form-control" id="gcashNumber" placeholder="09XX XXX XXXX" required>
+              </div>
+              <div class="alert alert-info">
+                <small>
+                  <i class="bi bi-info-circle me-2"></i>
+                  You will receive a payment request on your GCash app.
+                </small>
+              </div>
+            </form>
+          </div>
+          
+          <!-- PayMaya Form -->
+          <div id="paymayaForm" class="payment-form" style="display: none;">
+            <form>
+              <div class="mb-3">
+                <label for="paymayaNumber" class="form-label">PayMaya Mobile Number</label>
+                <input type="tel" class="form-control" id="paymayaNumber" placeholder="09XX XXX XXXX" required>
+              </div>
+              <div class="alert alert-info">
+                <small>
+                  <i class="bi bi-info-circle me-2"></i>
+                  You will receive a payment request on your PayMaya app.
+                </small>
+              </div>
+            </form>
+          </div>
+          
+          <!-- Credit/Debit Card Form -->
+          <div id="cardForm" class="payment-form" style="display: none;">
+            <form>
+              <div class="mb-3">
+                <label for="cardNumber" class="form-label">Card Number</label>
+                <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+              </div>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="cardExpiry" class="form-label">Expiry Date</label>
+                  <input type="text" class="form-control" id="cardExpiry" placeholder="MM/YY" maxlength="5" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="cardCvv" class="form-label">CVV</label>
+                  <input type="text" class="form-control" id="cardCvv" placeholder="123" maxlength="4" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="cardName" class="form-label">Cardholder Name</label>
+                <input type="text" class="form-control" id="cardName" placeholder="JUAN DELA CRUZ" required>
+              </div>
+              <div class="alert alert-warning">
+                <small>
+                  <i class="bi bi-shield-check me-2"></i>
+                  Your card information is encrypted and secure. We do not store your card details.
+                </small>
+              </div>
+            </form>
+          </div>
+          
+          <!-- Over-the-Counter Instructions -->
+          <div id="otcForm" class="payment-form" style="display: none;">
+            <div class="alert alert-info mb-3">
+              <h6 class="alert-heading">Payment Instructions</h6>
+              <p class="mb-0">Follow these steps to complete your payment:</p>
+            </div>
+            <ol class="mb-3">
+              <li class="mb-2">Visit any of the following payment centers:
+                <ul>
+                  <li>7-Eleven stores</li>
+                  <li>SM Business Centers</li>
+                  <li>Bayad Center</li>
+                  <li>Cebuana Lhuillier</li>
+                </ul>
+              </li>
+              <li class="mb-2">Provide your reference number: <strong class="text-primary">BCC-1700987654321-003</strong></li>
+              <li class="mb-2">Pay the total amount: <strong class="text-primary">₱ 7,850.00</strong></li>
+              <li>Keep your receipt for your records</li>
+            </ol>
+            <div class="alert alert-warning">
+              <small>
+                <i class="bi bi-clock me-2"></i>
+                Payment will be processed within 1-2 business days.
+              </small>
+            </div>
+          </div>
+          
+          <!-- Bank Deposit Instructions -->
+          <div id="depositForm" class="payment-form" style="display: none;">
+            <div class="alert alert-info mb-3">
+              <h6 class="alert-heading">Bank Deposit Details</h6>
+            </div>
+            <table class="table table-sm">
+              <tr>
+                <th>Account Name:</th>
+                <td>Butuan City Government</td>
+              </tr>
+              <tr>
+                <th>Bank:</th>
+                <td>Landbank of the Philippines</td>
+              </tr>
+              <tr>
+                <th>Account Number:</th>
+                <td><strong class="text-primary">1234-5678-9012</strong></td>
+              </tr>
+              <tr>
+                <th>Amount:</th>
+                <td><strong class="text-primary">₱ 7,850.00</strong></td>
+              </tr>
+            </table>
+            <div class="mb-3">
+              <label for="depositSlip" class="form-label">Upload Deposit Slip</label>
+              <input type="file" class="form-control" id="depositSlip" accept="image/*,.pdf" required>
+              <small class="form-text text-muted">Accepted formats: JPG, PNG, PDF (Max 5MB)</small>
+            </div>
+            <div class="alert alert-warning">
+              <small>
+                <i class="bi bi-clock me-2"></i>
+                Payment will be verified within 1-2 business days after deposit slip submission.
+              </small>
+            </div>
+          </div>
+          
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-primary" id="confirmPaymentBtn" onclick="processPayment()">
+            <i class="bi bi-check-circle me-2"></i>Confirm Payment
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Payment Success Modal -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body text-center p-5">
+          <div class="mb-4">
+            <i class="bi bi-check-circle-fill text-success" style="font-size: 5rem;"></i>
+          </div>
+          <h3 class="mb-3">Payment Successful!</h3>
+          <p class="text-secondary mb-4">
+            Your payment of <strong class="text-primary">₱ 7,850.00</strong> has been processed successfully.
+          </p>
+          <p class="small text-muted mb-4">
+            Transaction ID: <strong>TXN-202312051545-ABC123</strong><br>
+            Date: December 5, 2023 - 3:45 PM
+          </p>
+          <div class="d-grid gap-2">
+            <button class="btn btn-primary" onclick="downloadReceipt('current')">
+              <i class="bi bi-download me-2"></i>Download Receipt
+            </button>
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5>Butuan City ETRACS</h5>
+          <p class="text-muted">Official online portal for business permits and tax services.</p>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="new-business.html">New Business</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-telephone me-2"></i>(085) 225-0000
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-envelope me-2"></i>
+              <a href="mailto:etracs@butuancity.gov.ph">etracs@butuancity.gov.ph</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2023 Butuan City Government. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <ul class="nav">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="bi bi-house-fill"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="new-business.html">
+          <i class="bi bi-plus-circle"></i>
+          <span>Apply</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="tracking.html">
+          <i class="bi bi-clock-history"></i>
+          <span>Track</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="account.html">
+          <i class="bi bi-person-circle"></i>
+          <span>Account</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- FAB -->
+  <button class="fab" aria-label="Need help?">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+  
+  <!-- Page-specific JavaScript -->
+  <script>
+    let selectedMethod = null;
+    
+    /**
+     * Select payment method
+     */
+    function selectPaymentMethod(method) {
+      // Remove active class from all methods
+      document.querySelectorAll('.payment-method').forEach(el => {
+        el.classList.remove('active');
+      });
+      
+      // Add active class to selected method
+      const selectedEl = document.querySelector(`[data-method="${method}"]`);
+      selectedEl.classList.add('active');
+      
+      // Store selected method
+      selectedMethod = method;
+      
+      // Enable proceed button
+      document.getElementById('proceedPaymentBtn').disabled = false;
+      
+      // Show appropriate form in modal
+      document.getElementById('proceedPaymentBtn').onclick = function() {
+        showPaymentModal(method);
+      };
+    }
+    
+    /**
+     * Show payment modal with appropriate form
+     */
+    function showPaymentModal(method) {
+      // Hide all forms
+      document.querySelectorAll('.payment-form').forEach(form => {
+        form.style.display = 'none';
+      });
+      
+      // Show selected form
+      const formMap = {
+        'bank': 'bankForm',
+        'gcash': 'gcashForm',
+        'paymaya': 'paymayaForm',
+        'card': 'cardForm',
+        'otc': 'otcForm',
+        'deposit': 'depositForm'
+      };
+      
+      const formId = formMap[method];
+      if (formId) {
+        document.getElementById(formId).style.display = 'block';
+      }
+      
+      // Update modal title
+      const methodNames = {
+        'bank': 'Online Banking',
+        'gcash': 'GCash',
+        'paymaya': 'PayMaya',
+        'card': 'Credit/Debit Card',
+        'otc': 'Over-the-Counter',
+        'deposit': 'Bank Deposit'
+      };
+      
+      document.getElementById('paymentModalLabel').innerHTML = 
+        `<i class="bi bi-credit-card me-2"></i>${methodNames[method]} Payment`;
+      
+      // Show modal
+      const modal = new bootstrap.Modal(document.getElementById('paymentModal'));
+      modal.show();
+    }
+    
+    /**
+     * Process payment
+     */
+    function processPayment() {
+      // Show loading
+      const confirmBtn = document.getElementById('confirmPaymentBtn');
+      const originalText = confirmBtn.innerHTML;
+      confirmBtn.disabled = true;
+      confirmBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Processing...';
+      
+      // Simulate payment processing
+      setTimeout(() => {
+        // Hide payment modal
+        const paymentModal = bootstrap.Modal.getInstance(document.getElementById('paymentModal'));
+        paymentModal.hide();
+        
+        // Reset button
+        confirmBtn.disabled = false;
+        confirmBtn.innerHTML = originalText;
+        
+        // Show success modal
+        setTimeout(() => {
+          const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+          successModal.show();
+        }, 500);
+      }, 2000);
+    }
+    
+    /**
+     * Download receipt
+     */
+    function downloadReceipt(id) {
+      showToast('Info', 'Receipt download started...', 'info');
+      setTimeout(() => {
+        showToast('Success', 'Receipt downloaded successfully!', 'success');
+      }, 1000);
+    }
+    
+    /**
+     * Format card number input
+     */
+    document.addEventListener('DOMContentLoaded', function() {
+      const cardNumber = document.getElementById('cardNumber');
+      if (cardNumber) {
+        cardNumber.addEventListener('input', function(e) {
+          let value = e.target.value.replace(/\s/g, '');
+          let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+          e.target.value = formattedValue;
+        });
+      }
+      
+      const cardExpiry = document.getElementById('cardExpiry');
+      if (cardExpiry) {
+        cardExpiry.addEventListener('input', function(e) {
+          let value = e.target.value.replace(/\D/g, '');
+          if (value.length >= 2) {
+            value = value.slice(0, 2) + '/' + value.slice(2, 4);
+          }
+          e.target.value = value;
+        });
+      }
+    });
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for a new business permit in Butuan City through ETRACS">
+  
+  <title>New Business Application - Butuan City ETRACS</title>
+  
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  
+  <!-- Skip to Main Content -->
+  <a href="#main-content" class="skip-to-main">Skip to main content</a>
+  
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-water"></i>
+        <span>Butuan City ETRACS</span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="new-business.html">New Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="renewal.html">Renewal</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="tracking.html">Track Application</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="account.html">
+              <i class="bi bi-person-circle"></i> Account
+            </a>
+          </li>
+          <li class="nav-item">
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <div class="container">
+      
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">New Business Application</li>
+        </ol>
+      </nav>
+      
+      <!-- Page Header -->
+      <div class="text-center mb-5">
+        <h1 class="display-5 fw-bold text-gradient mb-3">New Business Permit Application</h1>
+        <p class="lead text-secondary">Complete the form below to apply for your business permit</p>
+        <div class="alert alert-info d-inline-flex align-items-center" role="alert">
+          <i class="bi bi-info-circle me-2"></i>
+          <span>Processing time: 3-5 business days</span>
+        </div>
+      </div>
+      
+      <!-- Multi-Step Wizard -->
+      <div class="wizard-container auto-save-form" id="newBusinessForm">
+        
+        <!-- Step Progress Indicator -->
+        <div class="wizard-steps">
+          <div class="wizard-step active" data-step="1">
+            <div class="wizard-step-number">1</div>
+            <div class="wizard-step-label">Business Info</div>
+          </div>
+          <div class="wizard-step" data-step="2">
+            <div class="wizard-step-number">2</div>
+            <div class="wizard-step-label">Owner Details</div>
+          </div>
+          <div class="wizard-step" data-step="3">
+            <div class="wizard-step-number">3</div>
+            <div class="wizard-step-label">Location</div>
+          </div>
+          <div class="wizard-step" data-step="4">
+            <div class="wizard-step-number">4</div>
+            <div class="wizard-step-label">Business Lines</div>
+          </div>
+          <div class="wizard-step" data-step="5">
+            <div class="wizard-step-number">5</div>
+            <div class="wizard-step-label">Documents</div>
+          </div>
+          <div class="wizard-step" data-step="6">
+            <div class="wizard-step-number">6</div>
+            <div class="wizard-step-label">Review</div>
+          </div>
+        </div>
+        
+        <!-- Wizard Content -->
+        <div class="wizard-content">
+          
+          <!-- Step 1: Business Information -->
+          <div class="wizard-step-content active" data-step="1">
+            <h4 class="mb-4">
+              <i class="bi bi-building me-2 text-primary"></i>Business Information
+            </h4>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="businessName" class="form-label">
+                  Business Name / Trade Name <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="businessName" 
+                  name="businessName" 
+                  placeholder="e.g., Juan's Sari-Sari Store"
+                  required
+                >
+                <div class="invalid-feedback">Please enter the business name.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="businessType" class="form-label">
+                  Business Type <span class="required">*</span>
+                </label>
+                <select class="form-select" id="businessType" name="businessType" required>
+                  <option value="" selected disabled>Choose business type...</option>
+                  <option value="single">Single Proprietorship</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="corporation">Corporation</option>
+                  <option value="cooperative">Cooperative</option>
+                </select>
+                <div class="invalid-feedback">Please select a business type.</div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="dtiNumber" class="form-label">
+                  DTI/SEC/CDA Registration Number <span class="required">*</span>
+                  <i class="bi bi-question-circle" title="Registration number from DTI, SEC, or CDA"></i>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="dtiNumber" 
+                  name="dtiNumber" 
+                  placeholder="e.g., 12345678901234"
+                  required
+                >
+                <div class="invalid-feedback">Please enter your registration number.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="registrationDate" class="form-label">
+                  Registration Date <span class="required">*</span>
+                </label>
+                <input 
+                  type="date" 
+                  class="form-control" 
+                  id="registrationDate" 
+                  name="registrationDate" 
+                  data-max-today
+                  required
+                >
+                <div class="invalid-feedback">Please enter the registration date.</div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="tinNumber" class="form-label">
+                  Tax Identification Number (TIN) <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="tinNumber" 
+                  name="tinNumber" 
+                  placeholder="000-000-000-000"
+                  maxlength="15"
+                  required
+                >
+                <div class="invalid-feedback">Please enter a valid TIN.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="businessCategory" class="form-label">
+                  Business Category <span class="required">*</span>
+                </label>
+                <select class="form-select" id="businessCategory" name="businessCategory" required>
+                  <option value="" selected disabled>Select category...</option>
+                  <option value="retail">Retail Trade</option>
+                  <option value="food">Food and Beverage</option>
+                  <option value="manufacturing">Manufacturing</option>
+                  <option value="services">Professional Services</option>
+                  <option value="construction">Construction</option>
+                  <option value="wholesale">Wholesale Trade</option>
+                  <option value="other">Other</option>
+                </select>
+                <div class="invalid-feedback">Please select a business category.</div>
+              </div>
+            </div>
+            
+            <div class="mb-3">
+              <label for="businessDescription" class="form-label">
+                Brief Description of Business Activities <span class="required">*</span>
+              </label>
+              <textarea 
+                class="form-control" 
+                id="businessDescription" 
+                name="businessDescription" 
+                rows="3" 
+                placeholder="Describe what your business does..."
+                maxlength="500"
+                required
+              ></textarea>
+              <div class="invalid-feedback">Please provide a brief description.</div>
+              <div class="character-counter"></div>
+            </div>
+          </div>
+          
+          <!-- Step 2: Owner Details -->
+          <div class="wizard-step-content" data-step="2">
+            <h4 class="mb-4">
+              <i class="bi bi-person me-2 text-primary"></i>Business Owner / Representative Details
+            </h4>
+            
+            <div class="row">
+              <div class="col-md-4 mb-3">
+                <label for="ownerFirstName" class="form-label">
+                  First Name <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerFirstName" 
+                  name="ownerFirstName" 
+                  placeholder="Juan"
+                  required
+                >
+                <div class="invalid-feedback">First name is required.</div>
+              </div>
+              
+              <div class="col-md-4 mb-3">
+                <label for="ownerMiddleName" class="form-label">
+                  Middle Name
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerMiddleName" 
+                  name="ownerMiddleName" 
+                  placeholder="Santos"
+                >
+              </div>
+              
+              <div class="col-md-4 mb-3">
+                <label for="ownerLastName" class="form-label">
+                  Last Name <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerLastName" 
+                  name="ownerLastName" 
+                  placeholder="Dela Cruz"
+                  required
+                >
+                <div class="invalid-feedback">Last name is required.</div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="ownerEmail" class="form-label">
+                  Email Address <span class="required">*</span>
+                </label>
+                <input 
+                  type="email" 
+                  class="form-control" 
+                  id="ownerEmail" 
+                  name="ownerEmail" 
+                  placeholder="owner@example.com"
+                  required
+                >
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="ownerMobile" class="form-label">
+                  Mobile Number <span class="required">*</span>
+                </label>
+                <input 
+                  type="tel" 
+                  class="form-control" 
+                  id="ownerMobile" 
+                  name="ownerMobile" 
+                  placeholder="09XX XXX XXXX"
+                  required
+                >
+                <div class="invalid-feedback">Please enter a valid mobile number.</div>
+              </div>
+            </div>
+            
+            <div class="mb-3">
+              <label for="ownerAddress" class="form-label">
+                Home Address <span class="required">*</span>
+              </label>
+              <input 
+                type="text" 
+                class="form-control mb-2" 
+                id="ownerAddress" 
+                name="ownerAddress" 
+                placeholder="House/Unit Number, Street"
+                required
+              >
+              <div class="invalid-feedback">Home address is required.</div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-4 mb-3">
+                <label for="ownerBarangay" class="form-label">
+                  Barangay <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerBarangay" 
+                  name="ownerBarangay" 
+                  placeholder="e.g., Libertad"
+                  required
+                >
+                <div class="invalid-feedback">Barangay is required.</div>
+              </div>
+              
+              <div class="col-md-4 mb-3">
+                <label for="ownerCity" class="form-label">
+                  City/Municipality <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerCity" 
+                  name="ownerCity" 
+                  value="Butuan City"
+                  required
+                >
+                <div class="invalid-feedback">City is required.</div>
+              </div>
+              
+              <div class="col-md-4 mb-3">
+                <label for="ownerProvince" class="form-label">
+                  Province <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="ownerProvince" 
+                  name="ownerProvince" 
+                  value="Agusan del Norte"
+                  required
+                >
+                <div class="invalid-feedback">Province is required.</div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="ownerGender" class="form-label">
+                  Gender <span class="required">*</span>
+                </label>
+                <select class="form-select" id="ownerGender" name="ownerGender" required>
+                  <option value="" selected disabled>Select gender...</option>
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                  <option value="other">Prefer not to say</option>
+                </select>
+                <div class="invalid-feedback">Please select gender.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="ownerBirthdate" class="form-label">
+                  Date of Birth <span class="required">*</span>
+                </label>
+                <input 
+                  type="date" 
+                  class="form-control" 
+                  id="ownerBirthdate" 
+                  name="ownerBirthdate" 
+                  data-max-today
+                  required
+                >
+                <div class="invalid-feedback">Date of birth is required.</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Step 3: Business Location -->
+          <div class="wizard-step-content" data-step="3">
+            <h4 class="mb-4">
+              <i class="bi bi-geo-alt me-2 text-primary"></i>Business Location
+            </h4>
+            
+            <div class="alert alert-warning d-flex align-items-start" role="alert">
+              <i class="bi bi-exclamation-triangle me-3 fs-5"></i>
+              <div>
+                <strong>Important:</strong> Ensure the business address matches your barangay clearance and lease contract (if rented).
+              </div>
+            </div>
+            
+            <div class="mb-3">
+              <label for="businessAddress" class="form-label">
+                Complete Business Address <span class="required">*</span>
+              </label>
+              <input 
+                type="text" 
+                class="form-control mb-2" 
+                id="businessAddress" 
+                name="businessAddress" 
+                placeholder="Building Name, Unit/Floor, Street"
+                required
+              >
+              <div class="invalid-feedback">Business address is required.</div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="businessBarangay" class="form-label">
+                  Barangay <span class="required">*</span>
+                </label>
+                <select class="form-select" id="businessBarangay" name="businessBarangay" required>
+                  <option value="" selected disabled>Select barangay...</option>
+                  <option value="Agusan Pequeno">Agusan Pequeño</option>
+                  <option value="Ambago">Ambago</option>
+                  <option value="Amparo">Amparo</option>
+                  <option value="Bancasi">Bancasi</option>
+                  <option value="Banza">Banza</option>
+                  <option value="Bonbon">Bonbon</option>
+                  <option value="Libertad">Libertad</option>
+                  <option value="Los Angeles">Los Angeles</option>
+                  <option value="Lumbocan">Lumbocan</option>
+                  <option value="Villa Kananga">Villa Kananga</option>
+                </select>
+                <div class="invalid-feedback">Please select a barangay.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="businessZipCode" class="form-label">
+                  ZIP Code <span class="required">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  class="form-control" 
+                  id="businessZipCode" 
+                  name="businessZipCode" 
+                  value="8600"
+                  required
+                >
+                <div class="invalid-feedback">ZIP code is required.</div>
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="ownershipType" class="form-label">
+                  Ownership Type <span class="required">*</span>
+                </label>
+                <select class="form-select" id="ownershipType" name="ownershipType" required>
+                  <option value="" selected disabled>Select ownership type...</option>
+                  <option value="owned">Owned</option>
+                  <option value="rented">Rented/Leased</option>
+                  <option value="other">Other arrangement</option>
+                </select>
+                <div class="invalid-feedback">Please select ownership type.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="businessPhone" class="form-label">
+                  Business Phone Number
+                </label>
+                <input 
+                  type="tel" 
+                  class="form-control" 
+                  id="businessPhone" 
+                  name="businessPhone" 
+                  placeholder="(085) XXX-XXXX"
+                >
+              </div>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="floorArea" class="form-label">
+                  Floor Area (sq. meters) <span class="required">*</span>
+                </label>
+                <input 
+                  type="number" 
+                  class="form-control" 
+                  id="floorArea" 
+                  name="floorArea" 
+                  placeholder="e.g., 50"
+                  min="1"
+                  required
+                >
+                <div class="invalid-feedback">Please enter the floor area.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="numberOfEmployees" class="form-label">
+                  Number of Employees <span class="required">*</span>
+                </label>
+                <input 
+                  type="number" 
+                  class="form-control" 
+                  id="numberOfEmployees" 
+                  name="numberOfEmployees" 
+                  placeholder="e.g., 5"
+                  min="1"
+                  required
+                >
+                <div class="invalid-feedback">Please enter number of employees.</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Step 4: Business Lines/Activities -->
+          <div class="wizard-step-content" data-step="4">
+            <h4 class="mb-4">
+              <i class="bi bi-briefcase me-2 text-primary"></i>Business Lines and Activities
+            </h4>
+            
+            <p class="text-secondary mb-4">
+              Specify all lines of business or activities your business will engage in. Each line may have different fee assessments.
+            </p>
+            
+            <div class="mb-4">
+              <label for="primaryLine" class="form-label">
+                Primary Business Line <span class="required">*</span>
+              </label>
+              <select class="form-select mb-2" id="primaryLine" name="primaryLine" required>
+                <option value="" selected disabled>Select primary business line...</option>
+                <option value="retail_food">Retail Sale of Food Items</option>
+                <option value="retail_general">Retail Sale of General Merchandise</option>
+                <option value="restaurant">Restaurant/Eatery</option>
+                <option value="bakery">Bakery</option>
+                <option value="pharmacy">Pharmacy/Drugstore</option>
+                <option value="hardware">Hardware Store</option>
+                <option value="salon">Beauty Salon/Barbershop</option>
+                <option value="repair">Repair Services</option>
+                <option value="transport">Transport Services</option>
+                <option value="printing">Printing Services</option>
+                <option value="it_services">IT/Computer Services</option>
+                <option value="consulting">Consulting Services</option>
+                <option value="other">Other (Please specify)</option>
+              </select>
+              <div class="invalid-feedback">Please select primary business line.</div>
+            </div>
+            
+            <div class="mb-4" id="otherPrimaryLineContainer" style="display: none;">
+              <label for="otherPrimaryLine" class="form-label">
+                Specify Other Primary Business Line
+              </label>
+              <input 
+                type="text" 
+                class="form-control" 
+                id="otherPrimaryLine" 
+                name="otherPrimaryLine" 
+                placeholder="Please specify..."
+              >
+            </div>
+            
+            <div class="mb-4">
+              <label class="form-label">Secondary Business Lines (Optional)</label>
+              <p class="text-secondary small">Add any additional business activities</p>
+              
+              <div id="secondaryLinesContainer">
+                <!-- Secondary lines will be added dynamically -->
+              </div>
+              
+              <button type="button" class="btn btn-outline-primary btn-sm" onclick="addSecondaryLine()">
+                <i class="bi bi-plus-circle me-2"></i>Add Secondary Line
+              </button>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="capitalInvestment" class="form-label">
+                  Total Capital Investment <span class="required">*</span>
+                </label>
+                <div class="input-group">
+                  <span class="input-group-text">₱</span>
+                  <input 
+                    type="number" 
+                    class="form-control" 
+                    id="capitalInvestment" 
+                    name="capitalInvestment" 
+                    placeholder="0.00"
+                    min="0"
+                    step="0.01"
+                    required
+                  >
+                </div>
+                <div class="invalid-feedback">Please enter capital investment.</div>
+              </div>
+              
+              <div class="col-md-6 mb-3">
+                <label for="grossReceipts" class="form-label">
+                  Estimated Annual Gross Receipts <span class="required">*</span>
+                </label>
+                <div class="input-group">
+                  <span class="input-group-text">₱</span>
+                  <input 
+                    type="number" 
+                    class="form-control" 
+                    id="grossReceipts" 
+                    name="grossReceipts" 
+                    placeholder="0.00"
+                    min="0"
+                    step="0.01"
+                    required
+                  >
+                </div>
+                <div class="invalid-feedback">Please enter estimated gross receipts.</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Step 5: Document Upload -->
+          <div class="wizard-step-content" data-step="5">
+            <h4 class="mb-4">
+              <i class="bi bi-file-earmark-arrow-up me-2 text-primary"></i>Upload Required Documents
+            </h4>
+            
+            <div class="alert alert-info d-flex align-items-start mb-4" role="alert">
+              <i class="bi bi-info-circle me-3 fs-5"></i>
+              <div>
+                <strong>Document Requirements:</strong>
+                <ul class="mb-0 mt-2">
+                  <li>All documents must be clear and legible</li>
+                  <li>Accepted formats: PDF, JPG, PNG</li>
+                  <li>Maximum file size: 5MB per document</li>
+                  <li>Scanned copies or clear photos accepted</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- DTI/SEC/CDA Registration -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                1. DTI/SEC/CDA Registration Certificate <span class="required">*</span>
+              </label>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="dtiCertificate" name="dtiCertificate" accept=".pdf,.jpg,.jpeg,.png">
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+            
+            <!-- Barangay Clearance -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                2. Barangay Business Clearance <span class="required">*</span>
+              </label>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="barangayClearance" name="barangayClearance" accept=".pdf,.jpg,.jpeg,.png">
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+            
+            <!-- Location Plan/Sketch -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                3. Location Plan/Vicinity Map <span class="required">*</span>
+              </label>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="locationPlan" name="locationPlan" accept=".pdf,.jpg,.jpeg,.png">
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+            
+            <!-- Valid ID -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                4. Valid Government-Issued ID of Owner <span class="required">*</span>
+              </label>
+              <p class="text-secondary small">Any valid ID with photo and signature (e.g., Driver's License, UMID, Passport, etc.)</p>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="validId" name="validId" accept=".pdf,.jpg,.jpeg,.png">
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+            
+            <!-- Contract of Lease (conditional) -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                5. Contract of Lease / Authorization Letter (if rented)
+              </label>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="leaseContract" name="leaseContract" accept=".pdf,.jpg,.jpeg,.png">
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+            
+            <!-- Additional Documents -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold">
+                6. Additional Supporting Documents (Optional)
+              </label>
+              <p class="text-secondary small">Fire Safety Inspection Certificate, Sanitary Permit, etc.</p>
+              <div class="file-upload-zone">
+                <i class="bi bi-cloud-upload"></i>
+                <p class="mb-2"><strong>Click to upload</strong> or drag and drop</p>
+                <p class="text-muted small mb-0">PDF, JPG, PNG (Max 5MB)</p>
+                <input type="file" id="additionalDocs" name="additionalDocs" accept=".pdf,.jpg,.jpeg,.png" multiple>
+              </div>
+              <div class="uploaded-files-list"></div>
+            </div>
+          </div>
+          
+          <!-- Step 6: Review and Submit -->
+          <div class="wizard-step-content" data-step="6">
+            <h4 class="mb-4">
+              <i class="bi bi-check-circle me-2 text-primary"></i>Review Your Application
+            </h4>
+            
+            <p class="text-secondary mb-4">
+              Please review all information carefully before submitting. You can go back to any step to make changes.
+            </p>
+            
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Business Information</h5>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <strong>Business Name:</strong>
+                    <p class="mb-0" id="review-businessName">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Business Type:</strong>
+                    <p class="mb-0" id="review-businessType">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>DTI/SEC/CDA Number:</strong>
+                    <p class="mb-0" id="review-dtiNumber">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>TIN:</strong>
+                    <p class="mb-0" id="review-tinNumber">-</p>
+                  </div>
+                  <div class="col-12 mb-3">
+                    <strong>Business Category:</strong>
+                    <p class="mb-0" id="review-businessCategory">-</p>
+                  </div>
+                  <div class="col-12">
+                    <strong>Description:</strong>
+                    <p class="mb-0" id="review-businessDescription">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Owner Details</h5>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <strong>Full Name:</strong>
+                    <p class="mb-0" id="review-ownerName">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Email:</strong>
+                    <p class="mb-0" id="review-ownerEmail">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Mobile:</strong>
+                    <p class="mb-0" id="review-ownerMobile">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Date of Birth:</strong>
+                    <p class="mb-0" id="review-ownerBirthdate">-</p>
+                  </div>
+                  <div class="col-12">
+                    <strong>Address:</strong>
+                    <p class="mb-0" id="review-ownerAddress">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Business Location</h5>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-12 mb-3">
+                    <strong>Complete Address:</strong>
+                    <p class="mb-0" id="review-businessAddress">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Barangay:</strong>
+                    <p class="mb-0" id="review-businessBarangay">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Ownership Type:</strong>
+                    <p class="mb-0" id="review-ownershipType">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Floor Area:</strong>
+                    <p class="mb-0" id="review-floorArea">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Number of Employees:</strong>
+                    <p class="mb-0" id="review-numberOfEmployees">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Business Lines</h5>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <strong>Primary Business Line:</strong>
+                    <p class="mb-0" id="review-primaryLine">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Capital Investment:</strong>
+                    <p class="mb-0" id="review-capitalInvestment">-</p>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <strong>Estimated Annual Gross Receipts:</strong>
+                    <p class="mb-0" id="review-grossReceipts">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="card mb-4">
+              <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Uploaded Documents</h5>
+              </div>
+              <div class="card-body">
+                <ul class="list-unstyled mb-0" id="review-documents">
+                  <li class="text-muted">No documents uploaded yet</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Declaration -->
+            <div class="card border-warning">
+              <div class="card-body">
+                <h5 class="card-title">
+                  <i class="bi bi-exclamation-triangle text-warning me-2"></i>Declaration
+                </h5>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" id="certifyTruth" name="certifyTruth" required>
+                  <label class="form-check-label" for="certifyTruth">
+                    I hereby certify that all information provided in this application is true, correct, and complete to the best of my knowledge. I understand that any false statement may result in the denial or cancellation of my business permit.
+                  </label>
+                </div>
+                
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                  <label class="form-check-label" for="agreeTerms">
+                    I have read and agree to the <a href="#" class="text-decoration-none">Terms and Conditions</a> and <a href="#" class="text-decoration-none">Data Privacy Policy</a> of Butuan City ETRACS.
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Wizard Navigation Buttons -->
+        <div class="wizard-actions">
+          <button type="button" class="btn btn-outline-secondary" id="wizardPrev">
+            <i class="bi bi-arrow-left me-2"></i>Previous
+          </button>
+          
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-outline-primary" onclick="saveDraft()">
+              <i class="bi bi-floppy me-2"></i>Save as Draft
+            </button>
+            <button type="button" class="btn btn-primary" id="wizardNext">
+              Next <i class="bi bi-arrow-right ms-2"></i>
+            </button>
+            <button type="button" class="btn btn-success" id="wizardSubmit" style="display: none;">
+              <i class="bi bi-send me-2"></i>Submit Application
+            </button>
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5>Butuan City ETRACS</h5>
+          <p class="text-muted">
+            Official online portal for business permits and tax services.
+          </p>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tracking.html">Track Application</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h5>Need Help?</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">
+              <i class="bi bi-telephone me-2"></i>(085) 225-0000
+            </li>
+            <li class="mb-2">
+              <i class="bi bi-envelope me-2"></i>
+              <a href="mailto:etracs@butuancity.gov.ph">etracs@butuancity.gov.ph</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2023 Butuan City Government. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav">
+    <ul class="nav">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">
+          <i class="bi bi-house-fill"></i>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link active" href="new-business.html">
+          <i class="bi bi-plus-circle"></i>
+          <span>Apply</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="tracking.html">
+          <i class="bi bi-clock-history"></i>
+          <span>Track</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="account.html">
+          <i class="bi bi-person-circle"></i>
+          <span>Account</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  
+  <!-- FAB -->
+  <button class="fab" aria-label="Need help?">
+    <i class="bi bi-chat-dots-fill"></i>
+  </button>
+  
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+  
+  <!-- Toast Container -->
+  <div class="toast-container"></div>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+  
+  <!-- Page-specific JavaScript -->
+  <script>
+    // Handle conditional display of "other" primary line field
+    document.getElementById('primaryLine').addEventListener('change', function() {
+      const otherContainer = document.getElementById('otherPrimaryLineContainer');
+      if (this.value === 'other') {
+        otherContainer.style.display = 'block';
+      } else {
+        otherContainer.style.display = 'none';
+      }
+    });
+    
+    // Add secondary business line
+    let secondaryLineCount = 0;
+    function addSecondaryLine() {
+      secondaryLineCount++;
+      const container = document.getElementById('secondaryLinesContainer');
+      
+      const lineDiv = document.createElement('div');
+      lineDiv.className = 'mb-3 d-flex gap-2';
+      lineDiv.innerHTML = `
+        <select class="form-select" name="secondaryLine${secondaryLineCount}">
+          <option value="">Select business line...</option>
+          <option value="retail_food">Retail Sale of Food Items</option>
+          <option value="retail_general">Retail Sale of General Merchandise</option>
+          <option value="restaurant">Restaurant/Eatery</option>
+          <option value="bakery">Bakery</option>
+          <option value="other">Other</option>
+        </select>
+        <button type="button" class="btn btn-outline-danger" onclick="this.parentElement.remove()">
+          <i class="bi bi-trash"></i>
+        </button>
+      `;
+      
+      container.appendChild(lineDiv);
+    }
+    
+    // Save draft function
+    function saveDraft() {
+      showToast('Success', 'Your application has been saved as a draft.', 'success');
+    }
+    
+    // Populate review section before showing step 6
+    AppState.currentStep = 1; // Reset to track properly
+    
+    // Override showStep to populate review data
+    const originalShowStep = window.showStep;
+    window.showStep = function(stepNumber) {
+      if (stepNumber === 6) {
+        populateReviewSection();
+      }
+      if (originalShowStep) {
+        originalShowStep(stepNumber);
+      }
+    };
+    
+    // Populate review section with form data
+    function populateReviewSection() {
+      // Business Info
+      document.getElementById('review-businessName').textContent = document.getElementById('businessName').value || '-';
+      document.getElementById('review-businessType').textContent = document.getElementById('businessType').selectedOptions[0]?.text || '-';
+      document.getElementById('review-dtiNumber').textContent = document.getElementById('dtiNumber').value || '-';
+      document.getElementById('review-tinNumber').textContent = document.getElementById('tinNumber').value || '-';
+      document.getElementById('review-businessCategory').textContent = document.getElementById('businessCategory').selectedOptions[0]?.text || '-';
+      document.getElementById('review-businessDescription').textContent = document.getElementById('businessDescription').value || '-';
+      
+      // Owner Details
+      const ownerName = [
+        document.getElementById('ownerFirstName').value,
+        document.getElementById('ownerMiddleName').value,
+        document.getElementById('ownerLastName').value
+      ].filter(n => n).join(' ');
+      document.getElementById('review-ownerName').textContent = ownerName || '-';
+      document.getElementById('review-ownerEmail').textContent = document.getElementById('ownerEmail').value || '-';
+      document.getElementById('review-ownerMobile').textContent = document.getElementById('ownerMobile').value || '-';
+      document.getElementById('review-ownerBirthdate').textContent = document.getElementById('ownerBirthdate').value || '-';
+      
+      const ownerAddress = [
+        document.getElementById('ownerAddress').value,
+        document.getElementById('ownerBarangay').value,
+        document.getElementById('ownerCity').value,
+        document.getElementById('ownerProvince').value
+      ].filter(a => a).join(', ');
+      document.getElementById('review-ownerAddress').textContent = ownerAddress || '-';
+      
+      // Business Location
+      const businessAddress = [
+        document.getElementById('businessAddress').value,
+        document.getElementById('businessBarangay').selectedOptions[0]?.text,
+        'Butuan City',
+        document.getElementById('businessZipCode').value
+      ].filter(a => a).join(', ');
+      document.getElementById('review-businessAddress').textContent = businessAddress || '-';
+      document.getElementById('review-businessBarangay').textContent = document.getElementById('businessBarangay').selectedOptions[0]?.text || '-';
+      document.getElementById('review-ownershipType').textContent = document.getElementById('ownershipType').selectedOptions[0]?.text || '-';
+      document.getElementById('review-floorArea').textContent = document.getElementById('floorArea').value ? document.getElementById('floorArea').value + ' sq. meters' : '-';
+      document.getElementById('review-numberOfEmployees').textContent = document.getElementById('numberOfEmployees').value || '-';
+      
+      // Business Lines
+      document.getElementById('review-primaryLine').textContent = document.getElementById('primaryLine').selectedOptions[0]?.text || '-';
+      document.getElementById('review-capitalInvestment').textContent = document.getElementById('capitalInvestment').value ? '₱ ' + parseFloat(document.getElementById('capitalInvestment').value).toLocaleString('en-PH', {minimumFractionDigits: 2}) : '-';
+      document.getElementById('review-grossReceipts').textContent = document.getElementById('grossReceipts').value ? '₱ ' + parseFloat(document.getElementById('grossReceipts').value).toLocaleString('en-PH', {minimumFractionDigits: 2}) : '-';
+      
+      // Documents
+      const docsList = document.getElementById('review-documents');
+      if (AppState.uploadedFiles.length > 0) {
+        docsList.innerHTML = AppState.uploadedFiles.map(file => 
+          `<li><i class="bi bi-check-circle text-success me-2"></i>${file.name}</li>`
+        ).join('');
+      } else {
+        docsList.innerHTML = '<li class="text-muted">No documents uploaded yet</li>';
+      }
+    }
+  </script>
+  
+</body>
+</html>
